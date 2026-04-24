@@ -1,4 +1,5 @@
 # cron/monitor.py — 盘中异动监控（cron调用入口）
+# 使用三重共振选股器：涨幅初筛 → 五维评分 → 缠论买点 → 黄金眼确认
 
 import sys
 import os
@@ -6,14 +7,18 @@ from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from screening.prescreen import get_prescreener
-from screening.deepscreen import get_deep_screener
-from screening.pool import get_pool
 from data.market import get_market
+
+# 压制 fusion_selector 的日志（cron环境不想刷屏）
+import logging
+logging.getLogger().setLevel(logging.WARNING)
+
+# 延迟导入 fusion_selector（初始化有点慢）
+from screening.fusion_selector import run_fusion_selector, generate_report
 
 
 def run_monitor():
-    """执行盘中监控：大盘 → 初筛 → 持仓预警"""
+    """执行盘中监控：大盘概况 → 全市场初筛 → 三重共振选股"""
     now = datetime.now()
     is_weekend = now.weekday() >= 5
     if is_weekend:
@@ -26,42 +31,50 @@ def run_monitor():
     output = []
 
     # 1. 大盘概况
-    market = get_market()
-    index = market.get_index_snapshot()
-    if index.get('sh'):
-        output.append(f"上证 {index['sh']['price']} ({index['sh']['change_pct']:+.2f}%)")
+    try:
+        market = get_market()
+        index = market.get_index_snapshot()
+        if index:
+            sh = index.get('sh', {})
+            sz = index.get('sz', {})
+            output.append(f"大盘 | 沪{sh.get('price','--')}({sh.get('change_pct','--')}) "
+                         f"深{sz.get('price','--')}({sz.get('change_pct','--')})")
+    except Exception as e:
+        output.append(f"大盘数据获取失败: {e}")
 
-    # 2. 初筛
-    prescreener = get_prescreener()
-    prescreen_results = prescreener.prescreen()
-    if prescreen_results:
-        output.append(f"\n初筛 {len(prescreen_results)}只:")
-        for s in prescreen_results[:5]:
-            output.append(f"  {s['name']}({s['code']}) 评分{s['score']} {' '.join(s['reasons'][:2])}")
-    else:
-        output.append("\n初筛：无结果")
+    # 2. 三重共振选股
+    try:
+        fusion_results = run_fusion_selector(max_stocks=50)
+        if fusion_results:
+            output.append(f"三重共振通过: {len(fusion_results)} 只")
 
-    # 3. 精筛（只对前10只）
-    if prescreen_results:
-        deep = get_deep_screener()
-        deep_results = deep.deep_scan(prescreen_results[:10])
-        output.append(f"\n精筛TOP5:")
-        for r in deep_results[:5]:
-            output.append(f"  {r['name']}({r['code']}) 综合{r['score']} [技术{r['tech_score']}/资金{r['fund_score']}]")
+            # 按等级分组
+            level3 = [r for r in fusion_results if '强力共振' in r.get('level', '')]
+            level2 = [r for r in fusion_results if '标准共振' in r.get('level', '')]
+            level1 = [r for r in fusion_results if '关注' in r.get('level', '')]
 
-    # 4. 持仓预警
-    pool = get_pool()
-    holdings = pool.get_holdings()
-    if holdings:
-        output.append(f"\n持仓 {len(holdings)}只:")
-        for p in holdings:
-            pool.update_price(p['id'], p['current_price'])
-            warn = "⚠️" if p['pnl_pct'] < -5 else "✅" if p['pnl_pct'] > 5 else "➖"
-            output.append(f"  {warn} {p['name']}({p['code']}) {p['pnl_pct']:+.2f}% [止损{p['stop_loss']}]")
+            for group_name, group in [('★★★强力', level3), ('★★标准', level2), ('★关注', level1)]:
+                if group:
+                    names = ' '.join([f"{r['name']}({r['change']:+.1f}%)" for r in group[:5]])
+                    output.append(f"  [{group_name}] {names}")
 
-    return '\n'.join(output)
+            # 总的详细报告也返回
+            report = generate_report(fusion_results)
+        else:
+            output.append("三重共振: 无符合条件的股票")
+            report = None
+    except Exception as e:
+        output.append(f"选股失败: {e}")
+        import traceback
+        output.append(traceback.format_exc()[-200:])
+        report = None
+
+    result = '\n'.join(output)
+    # 附上完整报告供查看
+    if report:
+        result += '\n\n==详细报告==\n' + report
+    return result
 
 
 if __name__ == '__main__':
-    result = run_monitor()
-    print(result)
+    print(run_monitor())
