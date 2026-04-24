@@ -22,6 +22,7 @@ from screening.ai_analysis import get_ai
 from screening.pool import get_pool
 from trading.ledger import get_ledger
 from futures.arbitrage import get_arb
+from screening.fusion_selector import run_fusion_selector
 from data.kline import get_kline
 
 app = Flask(__name__)
