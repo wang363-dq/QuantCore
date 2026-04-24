@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 缓存数据
+data/kline_cache/
+data/futures_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# 环境
+.env
