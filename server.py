@@ -245,6 +245,47 @@ def api_kline():
     return jsonify({'code': code, 'provider': kline.provider, 'kline': records, 'indicators': indicators})
 
 
+@app.route('/api/ai/analyze')
+def api_ai_analyze():
+    """AI分析单只股票"""
+    code = request.args.get('code', '')
+    if not code:
+        return jsonify({'error': '缺少code参数'}), 400
+    kline = get_kline()
+    df = kline.get_daily(code)
+    if df is None or df.empty:
+        return jsonify({'error': '数据获取失败'}), 404
+    records = df.tail(60).to_dict('records')
+    closes = [r['close'] for r in records]
+    volumes = [r['volume'] for r in records]
+    last = records[-1] if records else {}
+    ma5_v = sum(closes[-5:]) / min(5, len(closes)) if len(closes) >= 5 else 0
+    ma20_v = sum(closes[-20:]) / min(20, len(closes)) if len(closes) >= 20 else 0
+    vol_ma5 = sum(volumes[-5:]) / min(5, len(volumes)) if len(volumes) >= 5 else 0
+    volume_ratio = round(volumes[-1] / vol_ma5, 2) if vol_ma5 > 0 else 1
+    rsi_v = 50
+    if len(closes) > 14:
+        gains = losses = 0
+        for i in range(len(closes)-14, len(closes)):
+            diff = closes[i] - closes[i-1]
+            if diff > 0: gains += diff
+            else: losses -= diff
+        avg_g = gains / 14
+        avg_l = losses / 14
+        if avg_l != 0:
+            rs = avg_g / avg_l
+            rsi_v = 100 - (100 / (1 + rs))
+    tech_data = {
+        'ma5': round(ma5_v, 2), 'ma20': round(ma20_v, 2),
+        'rsi': round(rsi_v, 1), 'volume_ratio': volume_ratio,
+        'high_3d': max(closes[-3:]) if len(closes) >= 3 else closes[-1],
+    }
+    ai = get_ai()
+    name = last.get('name', code)
+    analysis = ai.analyze_stock(code, name, last.get('close', 0), 0, tech_data)
+    return jsonify({'code': code, 'name': name, 'analysis': analysis, 'tech': tech_data})
+
+
 # ========== 启动 ==========
 
 if __name__ == '__main__':

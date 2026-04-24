@@ -74,7 +74,7 @@ input:focus, select:focus { outline: none; border-color: #58a6ff; }
     <div class="tab active" onclick="switchTab('dashboard')">📊 仪表盘</div>
     <div class="tab" onclick="switchTab('screening')">🔍 选股</div>
     <div class="tab" onclick="switchTab('positions')">📋 持仓池</div>
-    <div class="tab" onclick="switchTab('research')">🔬 研究</div>
+    <div class="tab" onclick="switchTab('futures')">🔄 期货套利</div>
     <div class="tab" onclick="switchTab('stats')">📈 统计</div>
   </div>
 </div>
@@ -96,11 +96,11 @@ input:focus, select:focus { outline: none; border-color: #58a6ff; }
   <div class="flex-between mb-8">
     <h3>🔍 全市场选股</h3>
     <div class="flex gap-8">
-      <button class="btn btn-primary" onclick="loadPrescreen()">🔄 初筛</button>
-      <button class="btn btn-primary" onclick="loadDeepscreen()">⚡ 精筛+AI分析</button>
+      <button class="btn btn-primary" onclick="loadPrescreen()">🔄 初筛（快速）</button>
+      <button class="btn btn-primary" onclick="loadDeepscreen()">⚡ 精筛（评分+AI）</button>
     </div>
   </div>
-  <div class="card"><div id="screenResults"><p style="color:#8b949e;">点击上方按钮开始选股</p></div></div>
+  <div class="card"><div id="screenResults"><p style="color:#8b949e;">点击上方按钮开始选股<br>提示：开盘时段数据更准确</p></div></div>
 </div>
 
 <!-- ===== Page 3: 持仓池 ===== -->
@@ -115,27 +115,30 @@ input:focus, select:focus { outline: none; border-color: #58a6ff; }
     <table><thead><tr><th>代码</th><th>名称</th><th>开仓价</th><th>现价</th><th>盈亏%</th><th>来源策略</th><th>止损</th><th>操作</th></tr></thead>
     <tbody id="positionTable"></tbody></table>
   </div>
-  <div class="card">
-    <h3>持仓详情与操作</h3>
-    <div id="positionDetail">点击上方持仓行查看详情</div>
-  </div>
 </div>
 
-<!-- ===== Page 4: 研究 ===== -->
-<div id="page-research" class="page">
+<!-- ===== Page 4: 期货套利 ===== -->
+<div id="page-futures" class="page">
   <div class="grid2">
-    <div class="card"><h3>🔄 期货套利监控</h3><div id="futuresPanel"></div></div>
-    <div class="card"><h3>📊 模拟交易</h3><div id="paperTrading"></div></div>
+    <div class="card"><h3>📊 主要合约行情</h3><div id="futuresQuotes"></div></div>
+    <div class="card"><h3>📈 套利信号</h3><div id="arbitrageSignals"></div></div>
   </div>
-  <div class="card"><h3>📝 快速操作</h3>
-    <div class="flex gap-8">
-      <input type="text" id="tradeCode" placeholder="代码" style="width:80px">
-      <input type="text" id="tradeName" placeholder="名称" style="width:100px">
-      <input type="number" id="tradePrice" placeholder="价格" step="0.01" style="width:100px">
-      <input type="number" id="tradeQty" placeholder="数量" style="width:80px">
-      <select id="tradeDirection"><option value="long">买入</option><option value="short">卖出</option></select>
-      <input type="text" id="tradeStrategy" placeholder="策略" style="width:100px" value="手动">
-      <button class="btn btn-primary" onclick="submitTrade()">开仓</button>
+  <div class="card"><h3>📝 模拟交易</h3>
+    <div class="grid2" style="margin-bottom:12px;">
+      <div class="stats-card"><div class="num" id="openOrdersCount">0</div><div class="sub">持仓订单</div></div>
+      <div class="stats-card"><div class="num" id="tradeWinRate">0%</div><div class="sub">胜率</div></div>
+    </div>
+    <div style="max-height:300px;overflow-y:auto;"><div id="openOrdersList"></div></div>
+    <div class="mt-8"><h4 style="color:#8b949e;font-size:13px;">快速开仓</h4>
+      <div class="flex gap-8" style="flex-wrap:wrap;margin-top:8px;">
+        <input type="text" id="tradeCode" placeholder="代码" style="width:80px">
+        <input type="text" id="tradeName" placeholder="名称" style="width:100px">
+        <input type="number" id="tradePrice" placeholder="价格" step="0.01" style="width:100px">
+        <input type="number" id="tradeQty" placeholder="数量" style="width:80px">
+        <select id="tradeDirection"><option value="long">买入</option><option value="short">卖出</option></select>
+        <input type="text" id="tradeStrategy" placeholder="策略" style="width:100px" value="手动">
+        <button class="btn btn-primary" onclick="submitTrade()">开仓</button>
+      </div>
     </div>
   </div>
 </div>
@@ -161,23 +164,25 @@ input:focus, select:focus { outline: none; border-color: #58a6ff; }
   <div class="modal-content">
     <span class="close-btn" onclick="closeKline()">&times;</span>
     <h3 id="klineTitle" class="mb-8"></h3>
-    <div id="klineChart" style="height:400px;"></div>
+    <div id="klineChart" style="height:350px;"></div>
     <div id="klineIndicators" class="mt-8 grid3" style="color:#8b949e;font-size:12px;"></div>
+    <div id="klineAiAnalysis" class="mt-8" style="display:none;background:#1c2128;border:1px solid #30363d;border-radius:8px;padding:12px;">
+      <h4 style="color:#58a6ff;font-size:13px;margin-bottom:6px;">🤖 AI分析</h4>
+      <p id="klineAiText" style="font-size:12px;color:#c9d1d9;line-height:1.6;"></p>
+    </div>
   </div>
 </div>
 
 <script>
-let currentKlineCode = null;
-
 function switchTab(name) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
   document.getElementById('page-' + name).classList.add('active');
-  document.querySelector(`.tab[onclick="switchTab('${name}')"]`).classList.add('active');
+  document.querySelector(`.tab[onclick*="'${name}'"]`).classList.add('active');
   if (name === 'dashboard') loadDashboard();
   if (name === 'positions') loadPositions();
   if (name === 'stats') loadStats();
-  if (name === 'research') { loadFutures(); loadTrades(); }
+  if (name === 'futures') { loadFutures(); loadTrades(); }
 }
 
 // ===== 仪表盘 =====
@@ -187,15 +192,15 @@ async function loadDashboard() {
     const d = await r.json();
     const idx = d.index || {};
     document.getElementById('indexCards').innerHTML = `
-      <div class="card index-card"><div class="label">上证指数</div><div class="value">${idx.sh?.price ?? '-'}</div><div class="${idx.sh?.change_pct >= 0 ? 'up' : 'down'}">${(idx.sh?.change_pct ?? 0).toFixed(2)}%</div></div>
-      <div class="card index-card"><div class="label">深证成指</div><div class="value">${idx.sz?.price ?? '-'}</div><div class="${idx.sz?.change_pct >= 0 ? 'up' : 'down'}">${(idx.sz?.change_pct ?? 0).toFixed(2)}%</div></div>
-      <div class="card index-card"><div class="label">创业板指</div><div class="value">${idx.cy?.price ?? '-'}</div><div class="${idx.cy?.change_pct >= 0 ? 'up' : 'down'}">${(idx.cy?.change_pct ?? 0).toFixed(2)}%</div></div>
+      <div class="card index-card"><div class="label">上证指数</div><div class="value">${idx.sh?.price || '-'}</div><div class="${(idx.sh?.change_pct || 0) >= 0 ? 'up' : 'down'}">${(idx.sh?.change_pct || 0).toFixed(2)}%</div></div>
+      <div class="card index-card"><div class="label">深证成指</div><div class="value">${idx.sz?.price || '-'}</div><div class="${(idx.sz?.change_pct || 0) >= 0 ? 'up' : 'down'}">${(idx.sz?.change_pct || 0).toFixed(2)}%</div></div>
+      <div class="card index-card"><div class="label">创业板指</div><div class="value">${idx.cy?.price || '-'}</div><div class="${(idx.cy?.change_pct || 0) >= 0 ? 'up' : 'down'}">${(idx.cy?.change_pct || 0).toFixed(2)}%</div></div>
       <div class="card index-card"><div class="label">涨停/跌停</div><div class="value"><span class="up">${d.limit?.limit_up || 0}</span>/<span class="down">${d.limit?.limit_down || 0}</span></div></div>
     `;
     if (d.hot_boards) {
-      document.getElementById('hotBoards').innerHTML = d.hot_boards.map(b =>
-        `<div class="stock-item"><span>${b.name}</span><span class="${b.change_pct >= 0 ? 'up' : 'down'}">${b.main_net?.toFixed(0)}万 ${b.change_pct?.toFixed(2)}%</span></div>`
-      ).join('');
+      document.getElementById('hotBoards').innerHTML = d.hot_boards.length
+        ? d.hot_boards.map(b => `<div class="stock-item"><span>${b.name}</span><span class="${(b.change_pct || 0) >= 0 ? 'up' : 'down'}">${b.change_pct?.toFixed(2)}%</span></div>`).join('')
+        : '<p style="color:#8b949e;">暂无数据</p>';
     }
   } catch(e) { document.getElementById('indexCards').innerHTML = '<p class="down">加载失败</p>'; }
   loadPrescreenSummary();
@@ -206,12 +211,13 @@ async function loadPrescreenSummary() {
   try {
     const r = await fetch('/api/prescreen');
     const d = await r.json();
-    document.getElementById('latestPrescreen').innerHTML = d.stocks?.slice(0, 8).map(s =>
-      `<div class="stock-item clickable" onclick="showKline('${s.code}','${s.name}')">
-        <span><span class="stock-name">${s.name}</span> <span class="stock-code">${s.code}</span></span>
-        <span><span class="stock-score">${s.score}</span> ${s.reasons?.join(', ') || ''}</span>
-      </div>`
-    ).join('') || '<p style="color:#8b949e;">暂无数据</p>';
+    document.getElementById('latestPrescreen').innerHTML = d.stocks?.length
+      ? d.stocks.slice(0, 8).map(s =>
+        `<div class="stock-item clickable" onclick="showKline('${s.code}','${s.name}')">
+          <span><span class="stock-name">${s.name}</span> <span class="stock-code">${s.code}</span></span>
+          <span><span class="stock-score">${s.score}</span></span>
+        </div>`).join('')
+      : '<p style="color:#8b949e;">暂无数据</p>';
   } catch(e) {}
 }
 
@@ -220,7 +226,7 @@ async function loadPositionSummary() {
     const r = await fetch('/api/positions');
     const d = await r.json();
     document.getElementById('positionSnapshot').innerHTML = d.holdings?.length
-      ? d.holdings.map(p => `<div class="stock-item"><span>${p.name}(${p.code})</span><span class="${p.pnl_pct >= 0 ? 'up' : 'down'}">${p.pnl_pct?.toFixed(2)}%</span></div>`).join('')
+      ? d.holdings.map(p => `<div class="stock-item clickable" onclick="showKline('${p.code}','${p.name}')"><span>${p.name}(${p.code})</span><span class="${(p.pnl_pct || 0) >= 0 ? 'up' : 'down'}">${p.pnl_pct?.toFixed(2)}%</span></div>`).join('')
       : '<p style="color:#8b949e;">暂无持仓</p>';
   } catch(e) {}
 }
@@ -231,44 +237,44 @@ async function loadPrescreen() {
   try {
     const r = await fetch('/api/prescreen');
     const d = await r.json();
-    document.getElementById('screenResults').innerHTML = d.stocks?.length
-      ? `<table><thead><tr><th>代码</th><th>名称</th><th>现价</th><th>涨幅</th><th>量比</th><th>评分</th><th>理由</th><th>操作</th></tr></thead><tbody>${
-          d.stocks.map(s => `<tr>
+    const stocks = d.stocks || [];
+    document.getElementById('screenResults').innerHTML = stocks.length
+      ? `<table><thead><tr><th>代码</th><th>名称</th><th>现价</th><th>涨幅</th><th>量比</th><th>评分</th><th>操作</th></tr></thead><tbody>${
+          stocks.map(s => `<tr>
             <td class="clickable" onclick="showKline('${s.code}','${s.name}')">${s.code}</td>
             <td>${s.name}</td>
             <td>${s.price?.toFixed(2)}</td>
-            <td class="${s.change_pct >= 0 ? 'up' : 'down'}">${s.change_pct?.toFixed(2)}%</td>
+            <td class="${(s.change_pct || 0) >= 0 ? 'up' : 'down'}">${s.change_pct?.toFixed(2)}%</td>
             <td>${s.volume_ratio?.toFixed(2)}</td>
             <td><strong>${s.score}</strong></td>
-            <td>${s.reasons?.map(r => `<span class="badge badge-blue">${r}</span>`).join('')}</td>
-            <td><button class="btn btn-primary btn-sm" onclick="quickAdd('${s.code}','${s.name}',${s.price})">加入持仓</button></td>
+            <td><button class="btn btn-primary btn-sm" onclick="event.stopPropagation();quickAdd('${s.code}','${s.name}',${s.price || 0})">+持仓</button></td>
           </tr>`).join('')
         }</tbody></table>`
-      : '<p>无结果</p>';
-  } catch(e) { document.getElementById('screenResults').innerHTML = '<p class="down">加载失败</p>'; }
+      : '<p>无结果（非交易时段数据源可能关闭）</p>';
+  } catch(e) { document.getElementById('screenResults').innerHTML = '<p class="down">加载失败: ' + e.message + '</p>'; }
 }
 
 async function loadDeepscreen() {
-  document.getElementById('screenResults').innerHTML = '<p>深度分析中...</p>';
+  document.getElementById('screenResults').innerHTML = '<p>深度分析中（含AI解读，约15秒）...</p>';
   try {
     const r = await fetch('/api/deepscreen');
     const d = await r.json();
-    document.getElementById('screenResults').innerHTML = d.stocks?.length
-      ? `<table><thead><tr><th>代码</th><th>名称</th><th>综合评分</th><th>技术分</th><th>资金分</th><th>初筛分</th><th>涨幅</th><th>理由</th><th>操作</th></tr></thead><tbody>${
-          d.stocks.map(s => `<tr>
+    const stocks = d.stocks || [];
+    document.getElementById('screenResults').innerHTML = stocks.length
+      ? `<table><thead><tr><th>代码</th><th>名称</th><th>综合</th><th>技术</th><th>资金</th><th>涨幅</th><th>AI分析</th><th>操作</th></tr></thead><tbody>${
+          stocks.map(s => `<tr>
             <td class="clickable" onclick="showKline('${s.code}','${s.name}')">${s.code}</td>
             <td>${s.name}</td>
             <td><strong>${s.score}</strong></td>
             <td>${s.tech_score}</td>
             <td>${s.fund_score}</td>
-            <td>${s.prescreen_score}</td>
-            <td class="${s.change_pct >= 0 ? 'up' : 'down'}">${s.change_pct?.toFixed(2)}%</td>
-            <td>${s.reasons?.map(r => `<span class="badge badge-blue">${r}</span>`).join('')}</td>
-            <td><button class="btn btn-primary btn-sm" onclick="quickAdd('${s.code}','${s.name}',${s.price})">加入持仓</button></td>
+            <td class="${(s.change_pct || 0) >= 0 ? 'up' : 'down'}">${s.change_pct?.toFixed(2)}%</td>
+            <td style="max-width:200px;font-size:11px;color:#8b949e;">${s.ai_analysis || '-'}</td>
+            <td><button class="btn btn-primary btn-sm" onclick="event.stopPropagation();quickAdd('${s.code}','${s.name}',${s.price || 0})">+持仓</button></td>
           </tr>`).join('')
         }</tbody></table>`
       : '<p>无结果</p>';
-  } catch(e) { document.getElementById('screenResults').innerHTML = '<p class="down">加载失败</p>'; }
+  } catch(e) { document.getElementById('screenResults').innerHTML = '<p class="down">加载失败: ' + e.message + '</p>'; }
 }
 
 // ===== 持仓池 =====
@@ -278,25 +284,21 @@ async function loadPositions() {
   try {
     const r = await fetch('/api/positions');
     const d = await r.json();
-
-    if (d.stats) {
-      document.getElementById('positionStatsCards').innerHTML = `
-        <div class="card stats-card"><div class="num ${d.stats.total_pnl >= 0 ? 'up' : 'down'}">¥${d.stats.total_pnl?.toFixed(0)}</div><div class="sub">总盈亏</div></div>
-        <div class="card stats-card"><div class="num">${d.stats.win_rate}%</div><div class="sub">胜率 (${d.stats.win_trades}胜/${d.stats.loss_trades}负)</div></div>
-        <div class="card stats-card"><div class="num">${d.stats.holding_count}</div><div class="sub">当前持仓</div></div>
-      `;
-    }
-
+    const stats = d.stats || {};
+    document.getElementById('positionStatsCards').innerHTML = `
+      <div class="card stats-card"><div class="num ${(stats.total_pnl || 0) >= 0 ? 'up' : 'down'}">¥${(stats.total_pnl || 0).toFixed(0)}</div><div class="sub">总盈亏</div></div>
+      <div class="card stats-card"><div class="num">${stats.win_rate || 0}%</div><div class="sub">胜率 (${stats.win_trades || 0}胜/${stats.loss_trades || 0}负)</div></div>
+      <div class="card stats-card"><div class="num">${stats.holding_count || 0}</div><div class="sub">当前持仓</div></div>
+    `;
     document.getElementById('positionTable').innerHTML = d.holdings?.length
       ? d.holdings.map(p => `<tr class="clickable" onclick="selectPosition('${p.id}')" style="${selectedPositionId === p.id ? 'background:#1c2128;' : ''}">
-          <td>${p.code}</td>
-          <td>${p.name}</td>
-          <td>${p.entry_price}</td>
-          <td>${p.current_price}</td>
-          <td class="${p.pnl_pct >= 0 ? 'up' : 'down'}">${p.pnl_pct?.toFixed(2)}%</td>
-          <td><span class="badge badge-green">${p.strategy_source}</span></td>
-          <td class="down">${p.stop_loss}</td>
-          <td><button class="btn btn-danger btn-sm" onclick="event.stopPropagation(); closePosition('${p.id}')">平仓</button></td>
+          <td>${p.code}</td><td>${p.name}</td>
+          <td>${p.entry_price?.toFixed(2)}</td>
+          <td>${p.current_price?.toFixed(2)}</td>
+          <td class="${(p.pnl_pct || 0) >= 0 ? 'up' : 'down'}">${p.pnl_pct?.toFixed(2)}%</td>
+          <td><span class="badge badge-green">${p.strategy_source || '手动'}</span></td>
+          <td class="down">${p.stop_loss || '-'}</td>
+          <td><button class="btn btn-danger btn-sm" onclick="event.stopPropagation();closePosition('${p.id}')">平仓</button></td>
         </tr>`).join('')
       : '<tr><td colspan="8" style="text-align:center;color:#8b949e;">暂无持仓</td></tr>';
   } catch(e) {}
@@ -305,39 +307,38 @@ async function loadPositions() {
 function selectPosition(id) {
   selectedPositionId = id;
   loadPositions();
-  document.getElementById('positionDetail').innerHTML = '<p>持仓详情加载中...</p>';
-  // 获取该持仓K线
   fetch('/api/positions').then(r => r.json()).then(d => {
-    const pos = d.holdings?.find(p => p.id === id);
+    const pos = (d.holdings || []).find(p => p.id === id);
     if (pos) showKline(pos.code, pos.name);
   });
 }
 
 async function closePosition(id) {
-  if (!confirm('确认平仓？')) return;
+  const exitPrice = prompt('平仓价:');
+  if (!exitPrice || isNaN(parseFloat(exitPrice))) return;
   try {
     const r = await fetch('/api/position/close', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({id, exit_price: prompt('平仓价:') || 0})
+      body: JSON.stringify({id, exit_price: parseFloat(exitPrice)})
     });
     const d = await r.json();
-    if (d.ok) loadPositions();
-  } catch(e) {}
+    if (d.ok) { loadPositions(); alert('平仓成功'); }
+  } catch(e) { alert('平仓失败'); }
 }
 
 function showAddPosition() {
   const code = prompt('股票代码:');
   if (!code) return;
-  const name = prompt('股票名称:');
+  const name = prompt('名称:');
   const price = parseFloat(prompt('开仓价:') || 0);
-  const qty = parseInt(prompt('数量:') || 100);
+  const qty = parseInt(prompt('数量(默认100):') || 100);
   const strategy = prompt('策略来源:', '手动');
   fetch('/api/position/add', {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({code, name, price, quantity: qty, strategy})
-  }).then(() => loadPositions());
+    body: JSON.stringify({code, name, price, quantity: qty, strategy, note: ''})
+  }).then(r => r.json()).then(d => { if (d.ok) { loadPositions(); alert('添加成功'); }});
 }
 
 function quickAdd(code, name, price) {
@@ -346,31 +347,27 @@ function quickAdd(code, name, price) {
   fetch('/api/position/add', {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({code, name, price, quantity: qty, strategy})
-  }).then(() => loadPrescreen());
+    body: JSON.stringify({code, name, price, quantity: qty, strategy, note: ''})
+  }).then(r => r.json()).then(d => { if (d.ok) { alert('已加入持仓'); loadPrescreen(); }});
 }
 
-// ===== 研究 =====
+// ===== 期货套利 =====
 async function loadFutures() {
   try {
     const r = await fetch('/api/futures');
     const d = await r.json();
+    const quotes = d.quotes || {};
+    const signals = d.signals || [];
     let html = '<table><thead><tr><th>品种</th><th>价格</th><th>涨跌幅</th><th>持仓量</th></tr></thead><tbody>';
-    for (const [k, v] of Object.entries(d.quotes || {})) {
-      html += `<tr><td>${v.name}</td><td>${v.price}</td><td class="${v.change_pct >= 0 ? 'up' : 'down'}">${v.change_pct?.toFixed(2)}%</td><td>${(v.open_interest/10000)?.toFixed(0)}万</td></tr>`;
+    for (const [k, v] of Object.entries(quotes)) {
+      html += `<tr><td>${v.name || k}</td><td>${v.price ?? '-'}</td><td class="${(v.change_pct || 0) >= 0 ? 'up' : 'down'}">${(v.change_pct || 0).toFixed(2)}%</td><td>${v.open_interest ? (v.open_interest/10000).toFixed(0) + '万' : '-'}</td></tr>`;
     }
     html += '</tbody></table>';
-
-    if (d.signals?.length) {
-      html += '<div class="mt-8"><h4 style="color:#8b949e;">套利信号</h4>';
-      d.signals.forEach(s => {
-        html += `<div class="stock-item"><span>${s.pair_name}</span><span>价差: ${s.spread?.toFixed(2)} | 信号: ${s.signal}</span></div>`;
-      });
-      html += '</div>';
-    }
-
-    document.getElementById('futuresPanel').innerHTML = html;
-  } catch(e) { document.getElementById('futuresPanel').innerHTML = '<p class="down">加载失败</p>'; }
+    document.getElementById('futuresQuotes').innerHTML = html;
+    document.getElementById('arbitrageSignals').innerHTML = signals.length
+      ? signals.map(s => `<div class="stock-item"><span>${s.pair_name || s.pair}</span><span>价差: ${(s.spread || 0).toFixed(2)} | 信号: ${s.signal || '-'}</span></div>`).join('')
+      : '<p style="color:#8b949e;">无信号</p>';
+  } catch(e) { document.getElementById('futuresQuotes').innerHTML = '<p class="down">加载失败</p>'; }
 }
 
 async function loadTrades() {
@@ -378,32 +375,29 @@ async function loadTrades() {
     const r = await fetch('/api/trades');
     const d = await r.json();
     const s = d.stats || {};
-    document.getElementById('paperTrading').innerHTML = `
-      <div class="grid2" style="margin-bottom:8px;">
-        <div class="stats-card"><div class="num">${s.total_orders}</div><div class="sub">总交易</div></div>
-        <div class="stats-card"><div class="num ${s.win_rate >= 50 ? 'up' : 'down'}">${s.win_rate}%</div><div class="sub">胜率 (${s.wins}胜/${s.losses}负)</div></div>
-      </div>
-      <h4 style="color:#8b949e;margin-top:8px;">持仓中 (${s.open_orders})</h4>
-      ${d.open_orders?.slice(0, 5).map(o =>
-        `<div class="stock-item flex-between"><span>${o.name}(${o.code})</span><span>${o.direction === 'long' ? '多' : '空'} ${o.open_price}</span></div>`
-      ).join('') || '<p style="color:#8b949e;font-size:12px;">无持仓</p>'}
-    `;
+    document.getElementById('openOrdersCount').textContent = s.open_orders || 0;
+    document.getElementById('tradeWinRate').textContent = (s.win_rate || 0) + '%';
+    document.getElementById('openOrdersList').innerHTML = (d.open_orders || []).length
+      ? (d.open_orders || []).map(o =>
+        `<div class="stock-item flex-between"><span>${o.name || o.code}(${o.code})</span><span>${o.direction === 'long' ? '📈' : '📉'} ${o.open_price || '-'}</span></div>`
+      ).join('')
+      : '<p style="color:#8b949e;font-size:12px;padding:8px;">暂无持仓订单</p>';
   } catch(e) {}
 }
 
 function submitTrade() {
-  const code = document.getElementById('tradeCode').value;
-  const name = document.getElementById('tradeName').value;
+  const code = document.getElementById('tradeCode').value.trim();
+  const name = document.getElementById('tradeName').value.trim();
   const price = parseFloat(document.getElementById('tradePrice').value);
-  const qty = parseInt(document.getElementById('tradeQty').value);
+  const qty = parseInt(document.getElementById('tradeQty').value) || 100;
   const direction = document.getElementById('tradeDirection').value;
-  const strategy = document.getElementById('tradeStrategy').value;
+  const strategy = document.getElementById('tradeStrategy').value.trim() || '手动';
   if (!code || !price) return alert('请填写代码和价格');
   fetch('/api/trade/open', {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({code, name, price, quantity: qty || 100, direction, strategy})
-  }).then(r => r.json()).then(d => { if (d.ok) { loadTrades(); alert('开仓成功'); }});
+    body: JSON.stringify({code, name, price, quantity: qty, direction, strategy})
+  }).then(r => r.json()).then(d => { if (d.ok) { loadTrades(); alert('开仓成功'); } else { alert('开仓失败'); }});
 }
 
 // ===== 统计 =====
@@ -411,35 +405,29 @@ async function loadStats() {
   try {
     const r = await fetch('/api/pledger/stats');
     const d = await r.json();
-    const s = d.pool || {};
+    const pool = d.pool || {};
     document.getElementById('statsCards').innerHTML = `
-      <div class="card stats-card"><div class="num ${s.total_pnl >= 0 ? 'up' : 'down'}">¥${(s.total_pnl || 0).toFixed(0)}</div><div class="sub">累计盈亏</div></div>
-      <div class="card stats-card"><div class="num">${s.win_rate || 0}%</div><div class="sub">胜率</div></div>
-      <div class="card stats-card"><div class="num">${s.total_trades || 0}</div><div class="sub">总交易</div></div>
-      <div class="card stats-card"><div class="num">¥${(s.invested || 0).toFixed(0)}</div><div class="sub">持仓市值</div></div>
+      <div class="card stats-card"><div class="num ${(pool.total_pnl || 0) >= 0 ? 'up' : 'down'}">¥${(pool.total_pnl || 0).toFixed(0)}</div><div class="sub">累计盈亏</div></div>
+      <div class="card stats-card"><div class="num">${pool.win_rate || 0}%</div><div class="sub">胜率</div></div>
+      <div class="card stats-card"><div class="num">${pool.total_trades || 0}</div><div class="sub">总交易</div></div>
+      <div class="card stats-card"><div class="num">¥${(pool.invested || 0).toFixed(0)}</div><div class="sub">持仓市值</div></div>
     `;
-
-    // 策略贡献度
     const breakdown = d.strategy_breakdown || {};
     const keys = Object.keys(breakdown);
     document.getElementById('strategyBreakdown').innerHTML = keys.length
       ? `<table><thead><tr><th>策略来源</th><th>交易次数</th><th>盈亏</th><th>胜率</th></tr></thead><tbody>${
-          keys.map(k => `<tr><td><span class="badge badge-blue">${k}</span></td><td>${breakdown[k].count}</td><td class="${breakdown[k].pnl >= 0 ? 'up' : 'down'}">${breakdown[k].pnl.toFixed(2)}</td><td>${breakdown[k].win_rate}%</td></tr>`
+          keys.map(k => `<tr><td><span class="badge badge-blue">${k}</span></td><td>${breakdown[k].count || 0}</td><td class="${(breakdown[k].pnl || 0) >= 0 ? 'up' : 'down'}">${(breakdown[k].pnl || 0).toFixed(2)}</td><td>${breakdown[k].win_rate || 0}%</td></tr>`
         ).join('')}</tbody></table>`
       : '<p style="color:#8b949e;">暂无数据</p>';
-
-    // 交易历史
     try {
       const t = await fetch('/api/trades');
       const td = await t.json();
-      document.getElementById('tradeHistoryTable').innerHTML = td.closed_orders?.length
+      document.getElementById('tradeHistoryTable').innerHTML = (td.closed_orders || []).length
         ? td.closed_orders.slice(0, 20).map(o => `<tr>
-            <td>${o.close_time}</td>
-            <td>${o.code}</td>
+            <td>${o.close_time || '-'}</td><td>${o.code}</td>
             <td>${o.direction === 'long' ? '做多' : '做空'}</td>
-            <td>${o.open_price}</td>
-            <td>${o.close_price}</td>
-            <td class="${o.pnl >= 0 ? 'up' : 'down'}">${o.pnl?.toFixed(2)}</td>
+            <td>${o.open_price || '-'}</td><td>${o.close_price || '-'}</td>
+            <td class="${(o.pnl || 0) >= 0 ? 'up' : 'down'}">${(o.pnl || 0).toFixed(2)}</td>
             <td>${o.strategy || '-'}</td>
           </tr>`).join('')
         : '<tr><td colspan="7" style="text-align:center;color:#8b949e;">暂无历史交易</td></tr>';
@@ -447,54 +435,58 @@ async function loadStats() {
   } catch(e) {}
 }
 
-// ===== K线弹窗（对接真实API） =====
+// ===== K线弹窗（含AI） =====
 async function showKline(code, name) {
   document.getElementById('klineTitle').innerHTML = `${name} (${code})`;
   document.getElementById('klineModal').style.display = 'block';
   document.getElementById('klineIndicators').innerHTML = '加载中...';
+  document.getElementById('klineAiAnalysis').style.display = 'none';
   try {
     const r = await fetch('/api/kline?code=' + code);
     const d = await r.json();
-    if (d.error) { throw new Error(d.error); }
-
+    if (d.error) throw new Error(d.error);
     const data = d.kline || [];
-    if (!data.length) { throw new Error('empty data'); }
-
-    const trace = {
+    if (!data.length) throw new Error('无数据');
+    // K线图
+    Plotly.newPlot('klineChart', [{
       x: data.map(p => p.date),
       open: data.map(p => p.open),
       high: data.map(p => p.high),
       low: data.map(p => p.low),
       close: data.map(p => p.close),
-      type: 'candlestick',
-      name: code,
+      type: 'candlestick', name: code,
       increasing: {line: {color: '#3fb950'}},
       decreasing: {line: {color: '#f85149'}},
-    };
-    const layout = {
-      title: `${name} (${code})`,
-      paper_bgcolor: '#161b22',
-      plot_bgcolor: '#0d1117',
+    }], {
+      paper_bgcolor: '#161b22', plot_bgcolor: '#0d1117',
       font: {color: '#c9d1d9', size: 11},
       xaxis: {gridcolor: '#21262d', tickfont: {size: 10}},
       yaxis: {gridcolor: '#21262d', side: 'right'},
-      margin: {t: 30, r: 40, b: 30, l: 50},
-    };
-    Plotly.newPlot('klineChart', [trace], layout, {responsive: true});
-
+      margin: {t: 20, r: 40, b: 30, l: 50},
+    }, {responsive: true});
+    // 技术指标
     const ind = d.indicators || {};
-    const cls = ind.rsi >= 60 ? 'up' : ind.rsi <= 40 ? 'down' : '';
+    const rsiCls = ind.rsi >= 60 ? 'up' : ind.rsi <= 40 ? 'down' : '';
     document.getElementById('klineIndicators').innerHTML = `
-      <div><strong>MA5</strong> ${ind.ma5 || 'N/A'}</div>
-      <div><strong>MA20</strong> ${ind.ma20 || 'N/A'}</div>
-      <div><strong>RSI(14)</strong> <span class="${cls}">${ind.rsi || 'N/A'}</span></div>
-      <div><strong>最高</strong> ${ind.high || 'N/A'}</div>
-      <div><strong>最低</strong> ${ind.low || 'N/A'}</div>
-      <div><strong>收盘</strong> ${ind.close || 'N/A'}</div>
+      <div><strong>MA5</strong> ${ind.ma5 ?? '-'}</div>
+      <div><strong>MA20</strong> ${ind.ma20 ?? '-'}</div>
+      <div><strong>RSI(14)</strong> <span class="${rsiCls}">${ind.rsi ?? '-'}</span></div>
+      <div><strong>最高</strong> ${ind.high ?? '-'}</div>
+      <div><strong>最低</strong> ${ind.low ?? '-'}</div>
+      <div><strong>收盘</strong> ${ind.close ?? '-'}</div>
     `;
+    // AI分析
+    document.getElementById('klineAiAnalysis').style.display = 'block';
+    document.getElementById('klineAiText').textContent = 'AI分析加载中...';
+    try {
+      const aiR = await fetch('/api/ai/analyze?code=' + code);
+      const aiD = await aiR.json();
+      document.getElementById('klineAiText').textContent = aiD.analysis || '无法生成分析';
+    } catch(e) {
+      document.getElementById('klineAiText').textContent = 'AI分析暂时不可用';
+    }
   } catch(e) {
     document.getElementById('klineIndicators').innerHTML = '<p class="down">K线加载失败</p>';
-    console.error('Kline error:', e);
   }
 }
 
@@ -504,7 +496,7 @@ function closeKline() {
 }
 
 // 自动加载仪表盘
-loadDashboard();
+switchTab('dashboard');
 </script>
 </body>
 </html>
