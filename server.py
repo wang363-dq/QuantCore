@@ -4,7 +4,9 @@
 import sys
 import os
 import json
+import time
 from datetime import datetime
+from functools import wraps
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -16,6 +18,7 @@ from data.board import get_board
 from data.futures import get_futures
 from screening.prescreen import get_prescreener
 from screening.deepscreen import get_deep_screener
+from screening.ai_analysis import get_ai
 from screening.pool import get_pool
 from trading.ledger import get_ledger
 from futures.arbitrage import get_arb
@@ -23,21 +26,42 @@ from data.kline import get_kline
 
 app = Flask(__name__)
 
+# ========== 简单缓存 ==========
+_cache = {}
+
+def cached(ttl_seconds=60):
+    def decorator(func):
+        @wraps(func)
+        def wrapper(*args, **kwargs):
+            key = func.__name__
+            now = time.time()
+            if key in _cache and now - _cache[key]['time'] < ttl_seconds:
+                return _cache[key]['data']
+            result = func(*args, **kwargs)
+            _cache[key] = {'data': result, 'time': now}
+            return result
+        return wrapper
+    return decorator
+
 # ========== API 路由 ==========
 
 @app.route('/')
 def index():
     return send_from_directory('web', 'index.html')
 
-@app.route('/api/market')
-def api_market():
-    """大盘概况"""
+@cached(ttl_seconds=60)
+def _get_market_cached():
     market = get_market()
     index = market.get_index_snapshot()
     limit = market.get_limit_up_down()
     board = get_board()
     hot = board.get_hot_boards(5)
-    return jsonify({'index': index, 'limit': limit, 'hot_boards': hot})
+    return {'index': index, 'limit': limit, 'hot_boards': hot}
+
+@app.route('/api/market')
+def api_market():
+    """大盘概况（缓存60秒）"""
+    return jsonify(_get_market_cached())
 
 @app.route('/api/prescreen')
 def api_prescreen():
@@ -48,13 +72,28 @@ def api_prescreen():
 
 @app.route('/api/deepscreen')
 def api_deepscreen():
-    """精筛（需先调用prescreen）"""
+    """精筛（规则评分 + AI分析）"""
     prescreener = get_prescreener()
     prescreen_results = prescreener.prescreen()
     if not prescreen_results:
         return jsonify({'count': 0, 'stocks': []})
     deep = get_deep_screener()
     results = deep.deep_scan(prescreen_results[:20])
+    # AI增强
+    ai = get_ai()
+    for r in results[:5]:
+        tech_data = {
+            'ma5': r.get('tech_score', 50),
+            'ma20': 45,
+            'rsi': 50,
+            'volume_ratio': r.get('volume_ratio', 1),
+            'high_3d': r.get('price', 0),
+        }
+        r['ai_analysis'] = ai.analyze_stock(
+            r['code'], r['name'],
+            r.get('price', 0), r.get('change_pct', 0),
+            tech_data
+        )
     return jsonify({'count': len(results), 'stocks': results})
 
 @app.route('/api/positions')
@@ -97,9 +136,8 @@ def api_update_price():
     result = pool.update_price(data['id'], float(data['price']))
     return jsonify({'ok': result is not None, 'position': result})
 
-@app.route('/api/futures')
-def api_futures():
-    """期货行情"""
+@cached(ttl_seconds=60)
+def _get_futures_cached():
     fut = get_futures()
     quotes = {}
     for pair in ['M', 'RM', 'RB', 'HC', 'MA']:
@@ -108,7 +146,12 @@ def api_futures():
             quotes[pair] = q
     arb = get_arb()
     signals = arb.monitor_all()
-    return jsonify({'quotes': quotes, 'signals': signals})
+    return {'quotes': quotes, 'signals': signals}
+
+@app.route('/api/futures')
+def api_futures():
+    """期货行情（缓存60秒）"""
+    return jsonify(_get_futures_cached())
 
 @app.route('/api/trades')
 def api_trades():
