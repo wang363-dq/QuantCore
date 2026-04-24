@@ -19,13 +19,20 @@ from data.futures import get_futures
 from screening.prescreen import get_prescreener
 from screening.deepscreen import get_deep_screener
 from screening.ai_analysis import get_ai
-from screening.pool import get_pool
+from screening.pool import get_pool as get_holdings_pool
 from trading.ledger import get_ledger
+from trading.pool import get_pool as get_selection_pool
 from futures.arbitrage import get_arb
 from screening.fusion_selector import run_fusion_selector
 from data.kline import get_kline
+from backtest.api import backtest_bp, set_ai_hook
+from backtest.strategy_generator import get_strategy_generator_api, get_ai_registry
+
+# 注入AI策略钩子到回测API
+set_ai_hook(get_ai_registry)
 
 app = Flask(__name__)
+app.register_blueprint(backtest_bp)
 
 # ========== 简单缓存 ==========
 _cache = {}
@@ -43,6 +50,20 @@ def cached(ttl_seconds=60):
             return result
         return wrapper
     return decorator
+
+# ========== 工具函数 ==========
+
+def _clean_json(obj):
+    """递归清洗 numpy 类型为原生 Python 类型"""
+    if isinstance(obj, dict):
+        return {k: _clean_json(v) for k, v in obj.items()}
+    elif isinstance(obj, list):
+        return [_clean_json(v) for v in obj]
+    elif hasattr(obj, 'dtype'):
+        return obj.item()
+    elif isinstance(obj, float) and (obj != obj):
+        return None
+    return obj
 
 # ========== API 路由 ==========
 
@@ -66,41 +87,91 @@ def api_market():
 
 @app.route('/api/prescreen')
 def api_prescreen():
-    """全市场初筛"""
-    prescreener = get_prescreener()
-    results = prescreener.prescreen()
-    return jsonify({'count': len(results), 'stocks': results})
+    """股票共振选股 + 自动入池 + 自动开仓(标准共振及以上自动买入)"""
+    results = run_fusion_selector(max_stocks=50)
+    cleaned = _clean_json(results)
+    # 自动入选股池
+    sp = get_selection_pool()
+    sp.add_round(cleaned)
+    # 自动开仓: 标准共振及以上(level以[标准共振或[强力共振开头)
+    ledger = get_ledger()
+    opened = []
+    failed = []
+    for s in cleaned:
+        level = s.get('level', '')
+        if not (level.startswith('[标准共振') or level.startswith('[强力共振')):
+            continue
+        code = s.get('code', '')
+        name = s.get('name', '')
+        price = s.get('price', 0)
+        if price <= 0:
+            continue
+        # pool开仓
+        pool_ok, pool_msg = sp.try_open(code, name, price)
+        if pool_ok:
+            # 同步写入ledger
+            ledger.open_order(code, name, 'long', price, 100, strategy='三重共振')
+            opened.append({'code': code, 'name': name, 'price': price, 'msg': pool_msg})
+        else:
+            failed.append({'code': code, 'name': name, 'reason': pool_msg})
+    return jsonify({
+        'count': len(cleaned),
+        'stocks': cleaned,
+        'auto_opened': opened,
+        'auto_failed': failed
+    })
+@app.route('/api/pool/status')
+def api_pool_status():
+    """选股池状态"""
+    sp = get_selection_pool()
+    summary = sp.screen_summary()
+    latest = sp.get_latest_candidates()
+    return jsonify({'summary': summary, 'latest': latest})
+
+@app.route('/api/pool/open', methods=['POST'])
+def api_pool_open():
+    """选股池 → 模拟开仓"""
+    data = request.json
+    sp = get_selection_pool()
+    ok, msg = sp.try_open(data['code'], data['name'], float(data['price']))
+    return jsonify({'ok': ok, 'msg': msg})
+
+@app.route('/api/pool/close', methods=['POST'])
+def api_pool_close():
+    """选股池 → 模拟平仓"""
+    data = request.json
+    sp = get_selection_pool()
+    ok, msg = sp.try_close(data['code'], float(data['price']))
+    return jsonify({'ok': ok, 'msg': msg})
 
 @app.route('/api/deepscreen')
 def api_deepscreen():
-    """精筛（规则评分 + AI分析）"""
-    prescreener = get_prescreener()
-    prescreen_results = prescreener.prescreen()
-    if not prescreen_results:
+    """精筛（从选股池最新候选做AI分析）"""
+    sp = get_selection_pool()
+    candidates = sp.get_latest_candidates(min_level='B')
+    if not candidates:
         return jsonify({'count': 0, 'stocks': []})
-    deep = get_deep_screener()
-    results = deep.deep_scan(prescreen_results[:20])
-    # AI增强
+    # 取前5只做AI精筛
     ai = get_ai()
-    for r in results[:5]:
+    for r in candidates[:5]:
         tech_data = {
-            'ma5': r.get('tech_score', 50),
-            'ma20': 45,
-            'rsi': 50,
+            'ma5': r.get('ma5', 0),
+            'ma20': r.get('ma20', 0),
+            'rsi': r.get('rsi', 50),
             'volume_ratio': r.get('volume_ratio', 1),
-            'high_3d': r.get('price', 0),
+            'high_3d': r.get('high_3d', r.get('price', 0)),
         }
         r['ai_analysis'] = ai.analyze_stock(
             r['code'], r['name'],
-            r.get('price', 0), r.get('change_pct', 0),
+            r.get('price', 0), r.get('change', 0),
             tech_data
         )
-    return jsonify({'count': len(results), 'stocks': results})
+    return jsonify({'count': len(candidates[:5]), 'stocks': candidates[:5]})
 
 @app.route('/api/positions')
 def api_positions():
     """获取持仓"""
-    pool = get_pool()
+    pool = get_holdings_pool()
     holdings = pool.get_holdings()
     stats = pool.get_statistics()
     return jsonify({'holdings': holdings, 'stats': stats})
@@ -109,7 +180,7 @@ def api_positions():
 def api_add_position():
     """添加持仓"""
     data = request.json
-    pool = get_pool()
+    pool = get_holdings_pool()
     pos = pool.add_position(
         asset_type=data.get('type', 'stock'),
         code=data['code'],
@@ -125,7 +196,7 @@ def api_add_position():
 def api_close_position():
     """平仓"""
     data = request.json
-    pool = get_pool()
+    pool = get_holdings_pool()
     result = pool.close_position(data['id'], float(data['exit_price']))
     return jsonify({'ok': result is not None, 'position': result})
 
@@ -133,7 +204,7 @@ def api_close_position():
 def api_update_price():
     """更新持仓现价"""
     data = request.json
-    pool = get_pool()
+    pool = get_holdings_pool()
     result = pool.update_price(data['id'], float(data['price']))
     return jsonify({'ok': result is not None, 'position': result})
 
@@ -192,15 +263,23 @@ def api_close_trade():
 
 @app.route('/api/pledger/stats')
 def api_pledger_stats():
-    """交易统计汇总"""
+    """交易统计汇总（pool + ledger 双视图）"""
     ledger = get_ledger()
-    pool = get_pool()
+    sp = get_selection_pool()
     ledger_stats = ledger.get_stats()
-    pool_stats = pool.get_statistics()
+    positions = sp.get_positions()
+    closed = sp.get_closed()
+    open_pnl = sum(p.get('pnl', 0) for p in positions.values())
+    closed_pnl = sum(p.get('pnl', 0) for p in closed.values())
     return jsonify({
-        'ledger': ledger_stats,
-        'pool': pool_stats,
-        'strategy_breakdown': pool_stats.get('strategy_breakdown', {})
+        'capital': sp.data['current_capital'],
+        'initial_capital': 500000,
+        'total_pnl': round(sp.data['total_pnl'], 2),
+        'open_pnl': round(open_pnl, 2),
+        'open_positions': len(positions),
+        'closed_positions': len(closed),
+        'positions': positions,
+        'ledger_stats': ledger_stats,
     })
 
 @app.route('/api/kline')
@@ -213,37 +292,48 @@ def api_kline():
     df = kline.get_daily(code)
     if df is None or df.empty:
         return jsonify({'error': '数据获取失败', 'code': code}), 404
-    # 转为前端需要的格式
     records = df.tail(60).to_dict('records')
-    # 计算技术指标
     closes = [r['close'] for r in records]
     ma5 = sum(closes[-5:]) / min(5, len(closes)) if len(closes) >= 5 else 0
     ma20 = sum(closes[-20:]) / min(20, len(closes)) if len(closes) >= 20 else 0
-    # RSI
     rsi = 50
     if len(closes) > 14:
-        gains = 0
-        losses = 0
+        gains = losses = 0
         for i in range(len(closes)-14, len(closes)):
             diff = closes[i] - closes[i-1]
-            if diff > 0:
-                gains += diff
-            else:
-                losses -= diff
-        avg_gain = gains / 14
-        avg_loss = losses / 14
-        if avg_loss != 0:
-            rs = avg_gain / avg_loss
+            if diff > 0: gains += diff
+            else: losses -= diff
+        avg_g = gains / 14
+        avg_l = losses / 14
+        if avg_l != 0:
+            rs = avg_g / avg_l
             rsi = 100 - (100 / (1 + rs))
     indicators = {
-        'ma5': round(ma5, 2),
-        'ma20': round(ma20, 2),
-        'rsi': round(rsi, 1),
+        'ma5': round(ma5, 2), 'ma20': round(ma20, 2), 'rsi': round(rsi, 1),
         'high': max(closes) if closes else 0,
         'low': min(closes) if closes else 0,
         'close': closes[-1] if closes else 0,
     }
     return jsonify({'code': code, 'provider': kline.provider, 'kline': records, 'indicators': indicators})
+
+# ========== AI策略生成器 ==========
+
+_ai_strategy_api = get_strategy_generator_api()
+
+@app.route('/api/strategy/generate', methods=['POST'])
+def api_strategy_generate():
+    """AI策略生成: 自然语言→策略"""
+    data = request.get_json(force=True, silent=True) or {}
+    idea = data.get('idea', '')
+    if not idea:
+        return jsonify({'ok': False, 'error': '请提供策略想法'}), 400
+    result = _ai_strategy_api['generate'](idea)
+    return jsonify(result)
+
+@app.route('/api/strategy/list')
+def api_strategy_list():
+    """列出已生成的AI策略"""
+    return jsonify(_ai_strategy_api['register']())
 
 
 @app.route('/api/ai/analyze')

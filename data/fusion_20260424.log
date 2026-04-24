@@ -1,1 +1,2187 @@
 2026-04-24 12:49:15,360 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 12:52:45,574 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 12:52:45,602 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 12:52:45,603 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 12:52:55,425 [INFO] 127.0.0.1 - - [24/Apr/2026 12:52:55] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 12:53:40,183 [INFO] 127.0.0.1 - - [24/Apr/2026 12:53:40] "[33mGET /api/health HTTP/1.1[0m" 404 -
+2026-04-24 12:53:46,199 [INFO] 127.0.0.1 - - [24/Apr/2026 12:53:46] "[33mGET /api/health HTTP/1.1[0m" 404 -
+2026-04-24 12:53:53,419 [INFO] 127.0.0.1 - - [24/Apr/2026 12:53:53] "GET / HTTP/1.1" 200 -
+2026-04-24 12:55:30,848 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:30] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 12:55:33,973 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:33] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 12:55:43,830 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:43] "GET / HTTP/1.1" 200 -
+2026-04-24 12:55:45,395 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:45] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 12:55:46,344 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:46] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 12:55:46,351 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-24 12:55:46,665 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:46] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 12:55:51,147 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:51] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 12:55:56,735 [INFO] 127.0.0.1 - - [24/Apr/2026 12:55:56] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 12:56:23,118 [INFO] 127.0.0.1 - - [24/Apr/2026 12:56:23] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 12:56:23,428 [INFO] 127.0.0.1 - - [24/Apr/2026 12:56:23] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 12:56:23,793 [INFO] 127.0.0.1 - - [24/Apr/2026 12:56:23] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 12:56:23,795 [INFO] 127.0.0.1 - - [24/Apr/2026 12:56:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-24 12:56:28,092 [INFO] 127.0.0.1 - - [24/Apr/2026 12:56:28] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 12:56:36,747 [INFO] 127.0.0.1 - - [24/Apr/2026 12:56:36] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 12:57:35,267 [INFO] 127.0.0.1 - - [24/Apr/2026 12:57:35] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 12:57:38,243 [INFO] 127.0.0.1 - - [24/Apr/2026 12:57:38] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 12:57:38,555 [INFO] 127.0.0.1 - - [24/Apr/2026 12:57:38] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 12:57:42,448 [INFO] 127.0.0.1 - - [24/Apr/2026 12:57:42] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:00:16,663 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:00:22,736 [INFO] ============================================================
+2026-04-24 13:00:22,736 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:00:22,736 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:00:22,737 [INFO] ============================================================
+2026-04-24 13:00:24,522 [INFO] [Step1] 涨幅2-9.9%候选池: 7 只
+2026-04-24 13:00:24,523 [INFO] [1/7] 分析 济川药业(600566) 涨幅+5.49%
+2026-04-24 13:00:24,847 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:00:24,848 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:00:24,848 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:00:24,848 [INFO]       黄金眼信号: 
+2026-04-24 13:00:25,049 [INFO] [2/7] 分析 中芯国际(688981) 涨幅+5.03%
+2026-04-24 13:00:25,412 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:00:25,412 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:00:25,412 [INFO]       缠论信号: 
+2026-04-24 13:00:25,413 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:00:25,614 [INFO] [3/7] 分析 华润微(688396) 涨幅+4.55%
+2026-04-24 13:00:25,966 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:00:25,966 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:00:25,966 [INFO]       缠论信号: 
+2026-04-24 13:00:25,966 [INFO]       黄金眼信号: 
+2026-04-24 13:00:26,167 [INFO] [4/7] 分析 华友钴业(603799) 涨幅+2.73%
+2026-04-24 13:00:26,519 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:00:26,519 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:00:26,519 [INFO]       缠论信号: 
+2026-04-24 13:00:26,519 [INFO]       黄金眼信号: 
+2026-04-24 13:00:26,723 [INFO] [5/7] 分析 澜起科技(688008) 涨幅+2.57%
+2026-04-24 13:00:27,082 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:00:27,083 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:00:27,083 [INFO]       缠论信号: 
+2026-04-24 13:00:27,083 [INFO]       黄金眼信号: 金钻起涨(3次)
+2026-04-24 13:00:27,283 [INFO] [6/7] 分析 东风股份(600006) 涨幅+2.23%
+2026-04-24 13:00:27,664 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:00:27,865 [INFO] [7/7] 分析 豪威集团(603501) 涨幅+2.12%
+2026-04-24 13:00:28,174 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:00:28,374 [INFO] ============================================================
+2026-04-24 13:00:28,375 [INFO] 【选股完成】分析7只 | 共振通过5只
+2026-04-24 13:00:28,375 [INFO] ============================================================
+2026-04-24 13:00:28,375 [INFO] === 共振通过股票池 ===
+2026-04-24 13:00:28,375 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.49% 得分155
+2026-04-24 13:00:28,376 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:00:28,376 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.03% 得分128
+2026-04-24 13:00:28,376 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:00:28,376 [INFO]   [[标准共振★★☆]] 澜起科技(688008) 涨幅+2.57% 得分109
+2026-04-24 13:00:28,376 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:00:28,376 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+4.55% 得分90
+2026-04-24 13:00:28,376 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:00:28,377 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.73% 得分65
+2026-04-24 13:00:28,377 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:00:55,448 [INFO] 127.0.0.1 - - [24/Apr/2026 13:00:55] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-24 13:01:02,304 [INFO] 127.0.0.1 - - [24/Apr/2026 13:01:02] "GET / HTTP/1.1" 200 -
+2026-04-24 13:04:11,499 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:04:24,471 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:04:24,506 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:04:24,507 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:04:30,056 [INFO] 127.0.0.1 - - [24/Apr/2026 13:04:30] "GET /api/pool/status HTTP/1.1" 200 -
+2026-04-24 13:07:24,858 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:07:24,859 [INFO] ============================================================
+2026-04-24 13:07:24,859 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:07:24,859 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:07:24,859 [INFO] ============================================================
+2026-04-24 13:07:26,825 [INFO] [Step1] 涨幅2-9.9%候选池: 6 只
+2026-04-24 13:07:26,825 [INFO] [1/5] 分析 中芯国际(688981) 涨幅+6.69%
+2026-04-24 13:07:27,162 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:07:27,163 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:07:27,163 [INFO]       缠论信号: 
+2026-04-24 13:07:27,163 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:07:27,366 [INFO] [2/5] 分析 华润微(688396) 涨幅+6.60%
+2026-04-24 13:07:27,711 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:07:27,711 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:07:27,711 [INFO]       缠论信号: 
+2026-04-24 13:07:27,711 [INFO]       黄金眼信号: 
+2026-04-24 13:07:27,911 [INFO] [3/5] 分析 济川药业(600566) 涨幅+5.92%
+2026-04-24 13:07:28,222 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:07:28,222 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:07:28,222 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:07:28,223 [INFO]       黄金眼信号: 
+2026-04-24 13:07:28,423 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.29%
+2026-04-24 13:07:28,746 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:07:28,947 [INFO] [5/5] 分析 贵州茅台(600519) 涨幅+2.08%
+2026-04-24 13:07:29,355 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:07:29,557 [INFO] ============================================================
+2026-04-24 13:07:29,557 [INFO] 【选股完成】分析5只 | 共振通过3只
+2026-04-24 13:07:29,557 [INFO] ============================================================
+2026-04-24 13:07:29,557 [INFO] === 共振通过股票池 ===
+2026-04-24 13:07:29,557 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.92% 得分155
+2026-04-24 13:07:29,557 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:07:29,558 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+6.69% 得分145
+2026-04-24 13:07:29,558 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:07:29,558 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+6.60% 得分91
+2026-04-24 13:07:29,558 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:10:07,267 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:10:07,267 [INFO] ============================================================
+2026-04-24 13:10:07,267 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:10:07,267 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:10:07,268 [INFO] ============================================================
+2026-04-24 13:10:09,016 [INFO] [Step1] 涨幅2-9.9%候选池: 4 只
+2026-04-24 13:10:09,016 [INFO] [1/4] 分析 华润微(688396) 涨幅+6.00%
+2026-04-24 13:10:09,295 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:10:09,295 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:10:09,295 [INFO]       缠论信号: 
+2026-04-24 13:10:09,295 [INFO]       黄金眼信号: 
+2026-04-24 13:10:09,496 [INFO] [2/4] 分析 中芯国际(688981) 涨幅+5.96%
+2026-04-24 13:10:09,850 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:10:09,850 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:10:09,850 [INFO]       缠论信号: 
+2026-04-24 13:10:09,850 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:10:10,050 [INFO] [3/4] 分析 济川药业(600566) 涨幅+5.92%
+2026-04-24 13:10:10,414 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:10:10,414 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:10:10,414 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:10:10,414 [INFO]       黄金眼信号: 
+2026-04-24 13:10:10,615 [INFO] [4/4] 分析 豪威集团(603501) 涨幅+3.41%
+2026-04-24 13:10:10,953 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:10:11,154 [INFO] ============================================================
+2026-04-24 13:10:11,154 [INFO] 【选股完成】分析4只 | 共振通过3只
+2026-04-24 13:10:11,154 [INFO] ============================================================
+2026-04-24 13:10:11,155 [INFO] === 共振通过股票池 ===
+2026-04-24 13:10:11,155 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.92% 得分155
+2026-04-24 13:10:11,155 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:10:11,155 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.96% 得分145
+2026-04-24 13:10:11,155 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:10:11,155 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+6.00% 得分91
+2026-04-24 13:10:11,156 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:10:57,957 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:10:58,002 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:10:58,003 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:11:03,342 [INFO] ============================================================
+2026-04-24 13:11:03,343 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:11:03,343 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:11:03,344 [INFO] ============================================================
+2026-04-24 13:11:05,304 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:11:05,304 [INFO] [1/5] 分析 济川药业(600566) 涨幅+5.84%
+2026-04-24 13:11:05,636 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:11:05,638 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:05,639 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:11:05,639 [INFO]       黄金眼信号: 
+2026-04-24 13:11:05,840 [INFO] [2/5] 分析 华润微(688396) 涨幅+5.64%
+2026-04-24 13:11:06,212 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:11:06,212 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:06,212 [INFO]       缠论信号: 
+2026-04-24 13:11:06,212 [INFO]       黄金眼信号: 
+2026-04-24 13:11:06,413 [INFO] [3/5] 分析 中芯国际(688981) 涨幅+5.40%
+2026-04-24 13:11:06,780 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:11:06,781 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:11:06,781 [INFO]       缠论信号: 
+2026-04-24 13:11:06,781 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:11:06,982 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.31%
+2026-04-24 13:11:07,312 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:11:07,513 [INFO] [5/5] 分析 贵州茅台(600519) 涨幅+2.00%
+2026-04-24 13:11:07,888 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:11:08,090 [INFO] ============================================================
+2026-04-24 13:11:08,090 [INFO] 【选股完成】分析5只 | 共振通过3只
+2026-04-24 13:11:08,090 [INFO] ============================================================
+2026-04-24 13:11:08,091 [INFO] === 共振通过股票池 ===
+2026-04-24 13:11:08,091 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.84% 得分155
+2026-04-24 13:11:08,091 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:08,092 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.40% 得分145
+2026-04-24 13:11:08,092 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:11:08,093 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.64% 得分91
+2026-04-24 13:11:08,093 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:08,098 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:11:08,112 [INFO] 127.0.0.1 - - [24/Apr/2026 13:11:08] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:11:08,145 [ERROR] Exception on /api/pool/status [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 83, in api_pool_status
+    return jsonify({'summary': summary, 'latest': latest})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'latest'
+2026-04-24 13:11:08,152 [INFO] 127.0.0.1 - - [24/Apr/2026 13:11:08] "[35m[1mGET /api/pool/status HTTP/1.1[0m" 500 -
+2026-04-24 13:11:20,126 [INFO] ============================================================
+2026-04-24 13:11:20,127 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:11:20,127 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:11:20,128 [INFO] ============================================================
+2026-04-24 13:11:21,806 [INFO] [Step1] 涨幅2-9.9%候选池: 4 只
+2026-04-24 13:11:21,807 [INFO] [1/4] 分析 济川药业(600566) 涨幅+5.73%
+2026-04-24 13:11:22,174 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:11:22,175 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:22,175 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:11:22,175 [INFO]       黄金眼信号: 
+2026-04-24 13:11:22,376 [INFO] [2/4] 分析 华润微(688396) 涨幅+5.56%
+2026-04-24 13:11:22,699 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:11:22,700 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:22,700 [INFO]       缠论信号: 
+2026-04-24 13:11:22,701 [INFO]       黄金眼信号: 
+2026-04-24 13:11:22,901 [INFO] [3/4] 分析 中芯国际(688981) 涨幅+5.30%
+2026-04-24 13:11:23,259 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:11:23,259 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:11:23,259 [INFO]       缠论信号: 
+2026-04-24 13:11:23,260 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:11:23,461 [INFO] [4/4] 分析 豪威集团(603501) 涨幅+3.10%
+2026-04-24 13:11:23,804 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:11:24,006 [INFO] ============================================================
+2026-04-24 13:11:24,006 [INFO] 【选股完成】分析4只 | 共振通过3只
+2026-04-24 13:11:24,007 [INFO] ============================================================
+2026-04-24 13:11:24,007 [INFO] === 共振通过股票池 ===
+2026-04-24 13:11:24,008 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.73% 得分155
+2026-04-24 13:11:24,008 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:24,009 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.30% 得分145
+2026-04-24 13:11:24,009 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:11:24,010 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.56% 得分91
+2026-04-24 13:11:24,010 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:11:24,014 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:11:24,021 [INFO] 127.0.0.1 - - [24/Apr/2026 13:11:24] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:11:24,076 [ERROR] Exception on /api/pool/status [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 83, in api_pool_status
+    return jsonify({'summary': summary, 'latest': latest})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'latest'
+2026-04-24 13:11:24,083 [INFO] 127.0.0.1 - - [24/Apr/2026 13:11:24] "[35m[1mGET /api/pool/status HTTP/1.1[0m" 500 -
+2026-04-24 13:11:24,094 [INFO] 127.0.0.1 - - [24/Apr/2026 13:11:24] "GET /api/pledger/stats HTTP/1.1" 200 -
+2026-04-24 13:11:54,526 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:11:54,566 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:11:54,566 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:11:59,723 [ERROR] Exception on /api/pool/status [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 83, in api_pool_status
+    return jsonify({'summary': summary, 'latest': latest})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'latest'
+2026-04-24 13:11:59,725 [INFO] 127.0.0.1 - - [24/Apr/2026 13:11:59] "[35m[1mGET /api/pool/status HTTP/1.1[0m" 500 -
+2026-04-24 13:12:11,598 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:12:28,178 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:12:46,505 [INFO] 127.0.0.1 - - [24/Apr/2026 13:12:46] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 13:12:56,442 [INFO] 127.0.0.1 - - [24/Apr/2026 13:12:56] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:12:56,447 [INFO] ============================================================
+2026-04-24 13:12:56,448 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:12:56,448 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:12:56,448 [INFO] ============================================================
+2026-04-24 13:12:56,752 [INFO] 127.0.0.1 - - [24/Apr/2026 13:12:56] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:12:58,129 [INFO] [Step1] 涨幅2-9.9%候选池: 4 只
+2026-04-24 13:12:58,130 [INFO] [1/4] 分析 济川药业(600566) 涨幅+5.69%
+2026-04-24 13:12:58,457 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:12:58,458 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:12:58,458 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:12:58,458 [INFO]       黄金眼信号: 
+2026-04-24 13:12:58,658 [INFO] [2/4] 分析 中芯国际(688981) 涨幅+5.49%
+2026-04-24 13:12:59,009 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:12:59,009 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:12:59,009 [INFO]       缠论信号: 
+2026-04-24 13:12:59,010 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:12:59,210 [INFO] [3/4] 分析 华润微(688396) 涨幅+5.35%
+2026-04-24 13:12:59,581 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:12:59,581 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:12:59,582 [INFO]       缠论信号: 
+2026-04-24 13:12:59,582 [INFO]       黄金眼信号: 
+2026-04-24 13:12:59,782 [INFO] [4/4] 分析 豪威集团(603501) 涨幅+3.04%
+2026-04-24 13:13:00,129 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:13:00,330 [INFO] ============================================================
+2026-04-24 13:13:00,330 [INFO] 【选股完成】分析4只 | 共振通过3只
+2026-04-24 13:13:00,331 [INFO] ============================================================
+2026-04-24 13:13:00,331 [INFO] === 共振通过股票池 ===
+2026-04-24 13:13:00,332 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.69% 得分155
+2026-04-24 13:13:00,332 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:13:00,332 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.49% 得分146
+2026-04-24 13:13:00,332 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:13:00,333 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.35% 得分91
+2026-04-24 13:13:00,333 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:13:00,336 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:13:00,341 [INFO] 127.0.0.1 - - [24/Apr/2026 13:13:00] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:13:04,617 [INFO] ============================================================
+2026-04-24 13:13:04,617 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:13:04,618 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:13:04,618 [INFO] ============================================================
+2026-04-24 13:13:06,232 [INFO] [Step1] 涨幅2-9.9%候选池: 4 只
+2026-04-24 13:13:06,233 [INFO] [1/4] 分析 济川药业(600566) 涨幅+5.65%
+2026-04-24 13:13:06,633 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:13:06,634 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:13:06,634 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:13:06,635 [INFO]       黄金眼信号: 
+2026-04-24 13:13:06,835 [INFO] [2/4] 分析 中芯国际(688981) 涨幅+5.54%
+2026-04-24 13:13:07,210 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:13:07,210 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:13:07,210 [INFO]       缠论信号: 
+2026-04-24 13:13:07,211 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:13:07,411 [INFO] [3/4] 分析 华润微(688396) 涨幅+5.39%
+2026-04-24 13:13:07,833 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:13:07,835 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:13:07,835 [INFO]       缠论信号: 
+2026-04-24 13:13:07,835 [INFO]       黄金眼信号: 
+2026-04-24 13:13:08,036 [INFO] [4/4] 分析 豪威集团(603501) 涨幅+3.01%
+2026-04-24 13:13:08,494 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:13:08,695 [INFO] ============================================================
+2026-04-24 13:13:08,695 [INFO] 【选股完成】分析4只 | 共振通过3只
+2026-04-24 13:13:08,696 [INFO] ============================================================
+2026-04-24 13:13:08,696 [INFO] === 共振通过股票池 ===
+2026-04-24 13:13:08,696 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.65% 得分155
+2026-04-24 13:13:08,696 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:13:08,696 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.54% 得分146
+2026-04-24 13:13:08,697 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:13:08,697 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.39% 得分91
+2026-04-24 13:13:08,697 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:13:08,702 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:13:08,708 [INFO] 127.0.0.1 - - [24/Apr/2026 13:13:08] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:13:41,069 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:13:55,688 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:13:55,729 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:13:55,730 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:14:11,343 [INFO] 127.0.0.1 - - [24/Apr/2026 13:14:11] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:14:18,327 [INFO] 127.0.0.1 - - [24/Apr/2026 13:14:18] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 13:14:18,761 [INFO] 127.0.0.1 - - [24/Apr/2026 13:14:18] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:14:18,825 [INFO] 127.0.0.1 - - [24/Apr/2026 13:14:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-24 13:14:19,017 [INFO] ============================================================
+2026-04-24 13:14:19,017 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:14:19,017 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:14:19,018 [INFO] ============================================================
+2026-04-24 13:14:19,154 [INFO] 127.0.0.1 - - [24/Apr/2026 13:14:19] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:14:20,991 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:14:20,991 [INFO] [1/5] 分析 华润微(688396) 涨幅+5.58%
+2026-04-24 13:14:21,352 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:14:21,352 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:21,353 [INFO]       缠论信号: 
+2026-04-24 13:14:21,353 [INFO]       黄金眼信号: 
+2026-04-24 13:14:21,553 [INFO] [2/5] 分析 中芯国际(688981) 涨幅+5.58%
+2026-04-24 13:14:21,906 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:14:21,906 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:14:21,906 [INFO]       缠论信号: 
+2026-04-24 13:14:21,906 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:14:22,107 [INFO] [3/5] 分析 济川药业(600566) 涨幅+5.57%
+2026-04-24 13:14:22,449 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:14:22,450 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:22,450 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:14:22,450 [INFO]       黄金眼信号: 
+2026-04-24 13:14:22,651 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.18%
+2026-04-24 13:14:22,987 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:14:23,188 [INFO] [5/5] 分析 贵州茅台(600519) 涨幅+2.04%
+2026-04-24 13:14:23,515 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:14:23,716 [INFO] ============================================================
+2026-04-24 13:14:23,716 [INFO] 【选股完成】分析5只 | 共振通过3只
+2026-04-24 13:14:23,717 [INFO] ============================================================
+2026-04-24 13:14:23,717 [INFO] === 共振通过股票池 ===
+2026-04-24 13:14:23,717 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.57% 得分155
+2026-04-24 13:14:23,717 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:23,717 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.58% 得分146
+2026-04-24 13:14:23,718 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:14:23,718 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.58% 得分91
+2026-04-24 13:14:23,718 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:23,727 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:14:23,737 [INFO] 127.0.0.1 - - [24/Apr/2026 13:14:23] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:14:28,788 [INFO] ============================================================
+2026-04-24 13:14:28,789 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:14:28,789 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:14:28,789 [INFO] ============================================================
+2026-04-24 13:14:30,445 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:14:30,445 [INFO] [1/5] 分析 中芯国际(688981) 涨幅+5.65%
+2026-04-24 13:14:30,795 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:14:30,795 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:14:30,796 [INFO]       缠论信号: 
+2026-04-24 13:14:30,796 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:14:30,997 [INFO] [2/5] 分析 华润微(688396) 涨幅+5.64%
+2026-04-24 13:14:31,322 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:14:31,323 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:31,323 [INFO]       缠论信号: 
+2026-04-24 13:14:31,323 [INFO]       黄金眼信号: 
+2026-04-24 13:14:31,524 [INFO] [3/5] 分析 济川药业(600566) 涨幅+5.57%
+2026-04-24 13:14:31,842 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:14:31,842 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:31,842 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:14:31,843 [INFO]       黄金眼信号: 
+2026-04-24 13:14:32,043 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.30%
+2026-04-24 13:14:32,366 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:14:32,566 [INFO] [5/5] 分析 贵州茅台(600519) 涨幅+2.03%
+2026-04-24 13:14:32,905 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:14:33,105 [INFO] ============================================================
+2026-04-24 13:14:33,106 [INFO] 【选股完成】分析5只 | 共振通过3只
+2026-04-24 13:14:33,106 [INFO] ============================================================
+2026-04-24 13:14:33,107 [INFO] === 共振通过股票池 ===
+2026-04-24 13:14:33,107 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.57% 得分155
+2026-04-24 13:14:33,108 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:33,108 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.65% 得分146
+2026-04-24 13:14:33,108 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:14:33,109 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.64% 得分91
+2026-04-24 13:14:33,109 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:14:33,114 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:14:33,116 [INFO] 127.0.0.1 - - [24/Apr/2026 13:14:33] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:15:01,171 [INFO] ============================================================
+2026-04-24 13:15:01,172 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:15:01,172 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:15:01,173 [INFO] ============================================================
+2026-04-24 13:15:02,850 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:15:02,851 [INFO] [1/5] 分析 济川药业(600566) 涨幅+5.69%
+2026-04-24 13:15:03,166 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:15:03,167 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:03,168 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:15:03,169 [INFO]       黄金眼信号: 
+2026-04-24 13:15:03,370 [INFO] [2/5] 分析 中芯国际(688981) 涨幅+5.67%
+2026-04-24 13:15:03,698 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:15:03,699 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:15:03,699 [INFO]       缠论信号: 
+2026-04-24 13:15:03,699 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:15:03,900 [INFO] [3/5] 分析 华润微(688396) 涨幅+5.47%
+2026-04-24 13:15:04,223 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:15:04,223 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:04,223 [INFO]       缠论信号: 
+2026-04-24 13:15:04,223 [INFO]       黄金眼信号: 
+2026-04-24 13:15:04,424 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.32%
+2026-04-24 13:15:04,744 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:15:04,945 [INFO] [5/5] 分析 贵州茅台(600519) 涨幅+2.05%
+2026-04-24 13:15:05,261 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:15:05,462 [INFO] ============================================================
+2026-04-24 13:15:05,463 [INFO] 【选股完成】分析5只 | 共振通过3只
+2026-04-24 13:15:05,463 [INFO] ============================================================
+2026-04-24 13:15:05,463 [INFO] === 共振通过股票池 ===
+2026-04-24 13:15:05,464 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.69% 得分155
+2026-04-24 13:15:05,464 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:05,464 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.67% 得分146
+2026-04-24 13:15:05,465 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:15:05,465 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.47% 得分97
+2026-04-24 13:15:05,466 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:05,471 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:15:05,475 [INFO] 127.0.0.1 - - [24/Apr/2026 13:15:05] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:15:13,717 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:15:19,521 [INFO] ============================================================
+2026-04-24 13:15:19,522 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:15:19,522 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:15:19,522 [INFO] ============================================================
+2026-04-24 13:15:21,393 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:15:21,393 [INFO] [1/5] 分析 华润微(688396) 涨幅+5.67%
+2026-04-24 13:15:21,726 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:15:21,726 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:21,726 [INFO]       缠论信号: 
+2026-04-24 13:15:21,727 [INFO]       黄金眼信号: 
+2026-04-24 13:15:21,927 [INFO] [2/5] 分析 济川药业(600566) 涨幅+5.65%
+2026-04-24 13:15:22,212 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:15:22,212 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:22,213 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:15:22,213 [INFO]       黄金眼信号: 
+2026-04-24 13:15:22,413 [INFO] [3/5] 分析 中芯国际(688981) 涨幅+5.49%
+2026-04-24 13:15:22,711 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:15:22,712 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:15:22,712 [INFO]       缠论信号: 
+2026-04-24 13:15:22,712 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:15:22,912 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.28%
+2026-04-24 13:15:23,214 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:15:23,414 [INFO] [5/5] 分析 贵州茅台(600519) 涨幅+2.05%
+2026-04-24 13:15:23,723 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:15:23,924 [INFO] ============================================================
+2026-04-24 13:15:23,924 [INFO] 【选股完成】分析5只 | 共振通过3只
+2026-04-24 13:15:23,924 [INFO] ============================================================
+2026-04-24 13:15:23,924 [INFO] === 共振通过股票池 ===
+2026-04-24 13:15:23,924 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.65% 得分155
+2026-04-24 13:15:23,924 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:23,925 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.49% 得分146
+2026-04-24 13:15:23,925 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:15:23,925 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.67% 得分97
+2026-04-24 13:15:23,925 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:24,393 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:15:24,471 [INFO] ============================================================
+2026-04-24 13:15:24,471 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:15:24,471 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:15:24,471 [INFO] ============================================================
+2026-04-24 13:15:26,281 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:15:26,282 [INFO] [1/5] 分析 济川药业(600566) 涨幅+5.69%
+2026-04-24 13:15:26,648 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:15:26,648 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:26,648 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:15:26,648 [INFO]       黄金眼信号: 
+2026-04-24 13:15:26,852 [INFO] [2/5] 分析 华润微(688396) 涨幅+5.64%
+2026-04-24 13:15:27,197 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:15:27,198 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:27,198 [INFO]       缠论信号: 
+2026-04-24 13:15:27,198 [INFO]       黄金眼信号: 
+2026-04-24 13:15:27,398 [INFO] [3/5] 分析 中芯国际(688981) 涨幅+5.49%
+2026-04-24 13:15:27,719 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:15:27,719 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:15:27,720 [INFO]       缠论信号: 
+2026-04-24 13:15:27,720 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:15:27,920 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.18%
+2026-04-24 13:15:28,242 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼❌)
+2026-04-24 13:15:28,443 [INFO] [5/5] 分析 贵州茅台(600519) 涨幅+2.05%
+2026-04-24 13:15:28,758 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:15:28,958 [INFO] ============================================================
+2026-04-24 13:15:28,958 [INFO] 【选股完成】分析5只 | 共振通过3只
+2026-04-24 13:15:28,959 [INFO] ============================================================
+2026-04-24 13:15:28,959 [INFO] === 共振通过股票池 ===
+2026-04-24 13:15:28,959 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.69% 得分155
+2026-04-24 13:15:28,959 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:28,959 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.49% 得分146
+2026-04-24 13:15:28,959 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:15:28,959 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.64% 得分97
+2026-04-24 13:15:28,960 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:15:28,965 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 75, in api_prescreen
+    return jsonify({'count': len(results), 'stocks': results})
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'vol_pass'
+when serializing list item 0
+when serializing dict item 'stocks'
+2026-04-24 13:16:01,769 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:16:01,797 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:16:01,797 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:16:07,448 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:16:07,451 [INFO] 127.0.0.1 - - [24/Apr/2026 13:16:07] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:20:03,076 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:20:03,110 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:20:03,111 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:20:14,214 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:20:24,990 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:20:25,015 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:20:25,016 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:20:48,710 [INFO] 127.0.0.1 - - [24/Apr/2026 13:20:48] "GET / HTTP/1.1" 200 -
+2026-04-24 13:20:54,416 [INFO] 127.0.0.1 - - [24/Apr/2026 13:20:54] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 13:20:54,698 [INFO] 127.0.0.1 - - [24/Apr/2026 13:20:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-24 13:21:02,282 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:02,286 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:02] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:02,900 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:02] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:21:03,212 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:03,215 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:03] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:21:03,216 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:03] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:04,203 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:04,206 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:04] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:05,121 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:05,123 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:05] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:05,382 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:05,386 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:05] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:05,844 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:05,847 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:05] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:07,646 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:07,648 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:07] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:38,733 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:38,734 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:38] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:21:40,144 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:21:40,147 [INFO] 127.0.0.1 - - [24/Apr/2026 13:21:40] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:22:19,787 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:22:19,789 [INFO] 127.0.0.1 - - [24/Apr/2026 13:22:19] "[35m[1mGET /api/prescreen HTTP/1.1[0m" 500 -
+2026-04-24 13:22:29,132 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:22:29,196 [ERROR] Exception on /api/prescreen [GET]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _clean_json() missing 1 required positional argument: 'obj'
+2026-04-24 13:30:06,776 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:30:06,801 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:30:06,801 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:30:10,859 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:30:14,770 [INFO] ============================================================
+2026-04-24 13:30:14,770 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:30:14,770 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:30:14,770 [INFO] ============================================================
+2026-04-24 13:30:16,581 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:30:16,581 [INFO] [1/5] 分析 华润微(688396) 涨幅+6.62%
+2026-04-24 13:30:16,955 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:30:16,955 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:16,955 [INFO]       缠论信号: 
+2026-04-24 13:30:16,955 [INFO]       黄金眼信号: 
+2026-04-24 13:30:17,156 [INFO] [2/5] 分析 济川药业(600566) 涨幅+6.08%
+2026-04-24 13:30:17,451 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:30:17,451 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:17,451 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:30:17,451 [INFO]       黄金眼信号: 
+2026-04-24 13:30:17,652 [INFO] [3/5] 分析 中芯国际(688981) 涨幅+5.14%
+2026-04-24 13:30:17,954 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:30:17,954 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:30:17,954 [INFO]       缠论信号: 
+2026-04-24 13:30:17,954 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:30:18,155 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.55%
+2026-04-24 13:30:18,456 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:30:18,456 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:18,456 [INFO]       缠论信号: 
+2026-04-24 13:30:18,456 [INFO]       黄金眼信号: 
+2026-04-24 13:30:18,657 [INFO] [5/5] 分析 华友钴业(603799) 涨幅+2.64%
+2026-04-24 13:30:18,959 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:30:18,959 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:18,959 [INFO]       缠论信号: 
+2026-04-24 13:30:18,959 [INFO]       黄金眼信号: 
+2026-04-24 13:30:19,160 [INFO] ============================================================
+2026-04-24 13:30:19,160 [INFO] 【选股完成】分析5只 | 共振通过5只
+2026-04-24 13:30:19,160 [INFO] ============================================================
+2026-04-24 13:30:19,160 [INFO] === 共振通过股票池 ===
+2026-04-24 13:30:19,160 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.08% 得分155
+2026-04-24 13:30:19,160 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:19,160 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.14% 得分147
+2026-04-24 13:30:19,160 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:30:19,160 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+6.62% 得分97
+2026-04-24 13:30:19,160 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:19,161 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.64% 得分66
+2026-04-24 13:30:19,161 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:19,161 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.55% 得分65
+2026-04-24 13:30:19,161 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:51,954 [INFO] ============================================================
+2026-04-24 13:30:51,955 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:30:51,955 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:30:51,955 [INFO] ============================================================
+2026-04-24 13:30:53,760 [INFO] [Step1] 涨幅2-9.9%候选池: 5 只
+2026-04-24 13:30:53,760 [INFO] [1/5] 分析 济川药业(600566) 涨幅+6.16%
+2026-04-24 13:30:54,042 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:30:54,042 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:54,042 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:30:54,042 [INFO]       黄金眼信号: 
+2026-04-24 13:30:54,242 [INFO] [2/5] 分析 华润微(688396) 涨幅+6.15%
+2026-04-24 13:30:54,529 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:30:54,529 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:54,530 [INFO]       缠论信号: 
+2026-04-24 13:30:54,530 [INFO]       黄金眼信号: 
+2026-04-24 13:30:54,730 [INFO] [3/5] 分析 中芯国际(688981) 涨幅+5.15%
+2026-04-24 13:30:55,037 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:30:55,037 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:30:55,037 [INFO]       缠论信号: 
+2026-04-24 13:30:55,037 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:30:55,238 [INFO] [4/5] 分析 豪威集团(603501) 涨幅+3.56%
+2026-04-24 13:30:55,559 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:30:55,559 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:55,559 [INFO]       缠论信号: 
+2026-04-24 13:30:55,559 [INFO]       黄金眼信号: 
+2026-04-24 13:30:55,760 [INFO] [5/5] 分析 华友钴业(603799) 涨幅+2.73%
+2026-04-24 13:30:56,069 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:30:56,070 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:56,070 [INFO]       缠论信号: 
+2026-04-24 13:30:56,070 [INFO]       黄金眼信号: 
+2026-04-24 13:30:56,270 [INFO] ============================================================
+2026-04-24 13:30:56,271 [INFO] 【选股完成】分析5只 | 共振通过5只
+2026-04-24 13:30:56,271 [INFO] ============================================================
+2026-04-24 13:30:56,271 [INFO] === 共振通过股票池 ===
+2026-04-24 13:30:56,271 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.16% 得分155
+2026-04-24 13:30:56,271 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:56,271 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.15% 得分147
+2026-04-24 13:30:56,271 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:30:56,271 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+6.15% 得分97
+2026-04-24 13:30:56,271 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:56,271 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.73% 得分66
+2026-04-24 13:30:56,271 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:56,271 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.56% 得分65
+2026-04-24 13:30:56,271 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:30:56,279 [INFO] 127.0.0.1 - - [24/Apr/2026 13:30:56] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:31:07,666 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:07] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 13:31:07,852 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-24 13:31:14,324 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:14] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 13:31:15,570 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:15] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:31:17,915 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:17] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:31:23,085 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:23] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:31:23,396 [INFO] ============================================================
+2026-04-24 13:31:23,397 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:31:23,397 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:31:23,398 [INFO] ============================================================
+2026-04-24 13:31:23,398 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:23] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:31:25,059 [INFO] [Step1] 涨幅2-9.9%候选池: 6 只
+2026-04-24 13:31:25,060 [INFO] [1/6] 分析 济川药业(600566) 涨幅+6.12%
+2026-04-24 13:31:25,378 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:25,378 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:25,378 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:31:25,379 [INFO]       黄金眼信号: 
+2026-04-24 13:31:25,579 [INFO] [2/6] 分析 华润微(688396) 涨幅+5.90%
+2026-04-24 13:31:25,911 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:25,911 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:25,911 [INFO]       缠论信号: 
+2026-04-24 13:31:25,911 [INFO]       黄金眼信号: 
+2026-04-24 13:31:26,112 [INFO] [3/6] 分析 中芯国际(688981) 涨幅+4.98%
+2026-04-24 13:31:26,484 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:26,484 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:26,485 [INFO]       缠论信号: 
+2026-04-24 13:31:26,485 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:31:26,685 [INFO] [4/6] 分析 豪威集团(603501) 涨幅+3.45%
+2026-04-24 13:31:27,004 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:27,005 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:27,005 [INFO]       缠论信号: 
+2026-04-24 13:31:27,005 [INFO]       黄金眼信号: 
+2026-04-24 13:31:27,206 [INFO] [5/6] 分析 华友钴业(603799) 涨幅+2.41%
+2026-04-24 13:31:27,554 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:27,554 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:27,554 [INFO]       缠论信号: 
+2026-04-24 13:31:27,555 [INFO]       黄金眼信号: 
+2026-04-24 13:31:27,755 [INFO] [6/6] 分析 澜起科技(688008) 涨幅+2.00%
+2026-04-24 13:31:28,081 [INFO]   └─ ❌ 未通过 (五维❌ 缠论❌ 黄金眼✅)
+2026-04-24 13:31:28,282 [INFO] ============================================================
+2026-04-24 13:31:28,282 [INFO] 【选股完成】分析6只 | 共振通过5只
+2026-04-24 13:31:28,282 [INFO] ============================================================
+2026-04-24 13:31:28,282 [INFO] === 共振通过股票池 ===
+2026-04-24 13:31:28,282 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.12% 得分155
+2026-04-24 13:31:28,283 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:28,283 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.98% 得分147
+2026-04-24 13:31:28,283 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:28,283 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.90% 得分97
+2026-04-24 13:31:28,283 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:28,283 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.41% 得分66
+2026-04-24 13:31:28,283 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:28,283 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.45% 得分65
+2026-04-24 13:31:28,283 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:28,292 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:28] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:31:28,296 [INFO] ============================================================
+2026-04-24 13:31:28,297 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:31:28,297 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:31:28,297 [INFO] ============================================================
+2026-04-24 13:31:30,101 [INFO] [Step1] 涨幅2-9.9%候选池: 6 只
+2026-04-24 13:31:30,102 [INFO] [1/6] 分析 济川药业(600566) 涨幅+6.08%
+2026-04-24 13:31:30,420 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:30,420 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:30,420 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:31:30,421 [INFO]       黄金眼信号: 
+2026-04-24 13:31:30,621 [INFO] [2/6] 分析 华润微(688396) 涨幅+5.79%
+2026-04-24 13:31:30,964 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:30,964 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:30,964 [INFO]       缠论信号: 
+2026-04-24 13:31:30,964 [INFO]       黄金眼信号: 
+2026-04-24 13:31:31,164 [INFO] [3/6] 分析 中芯国际(688981) 涨幅+4.96%
+2026-04-24 13:31:31,492 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:31,492 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:31,492 [INFO]       缠论信号: 
+2026-04-24 13:31:31,492 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:31:31,693 [INFO] [4/6] 分析 豪威集团(603501) 涨幅+3.45%
+2026-04-24 13:31:32,014 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:32,014 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:32,014 [INFO]       缠论信号: 
+2026-04-24 13:31:32,014 [INFO]       黄金眼信号: 
+2026-04-24 13:31:32,215 [INFO] [5/6] 分析 华友钴业(603799) 涨幅+2.54%
+2026-04-24 13:31:32,545 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:32,545 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:32,545 [INFO]       缠论信号: 
+2026-04-24 13:31:32,545 [INFO]       黄金眼信号: 
+2026-04-24 13:31:32,746 [INFO] [6/6] 分析 澜起科技(688008) 涨幅+2.01%
+2026-04-24 13:31:33,094 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:33,095 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:33,095 [INFO]       缠论信号: 
+2026-04-24 13:31:33,095 [INFO]       黄金眼信号: 金钻起涨(3次)
+2026-04-24 13:31:33,295 [INFO] ============================================================
+2026-04-24 13:31:33,296 [INFO] 【选股完成】分析6只 | 共振通过6只
+2026-04-24 13:31:33,296 [INFO] ============================================================
+2026-04-24 13:31:33,296 [INFO] === 共振通过股票池 ===
+2026-04-24 13:31:33,296 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.08% 得分155
+2026-04-24 13:31:33,296 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:33,296 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.96% 得分147
+2026-04-24 13:31:33,296 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:33,297 [INFO]   [[标准共振★★☆]] 澜起科技(688008) 涨幅+2.01% 得分110
+2026-04-24 13:31:33,297 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:33,297 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.79% 得分97
+2026-04-24 13:31:33,297 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:33,297 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.54% 得分66
+2026-04-24 13:31:33,297 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:33,297 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.45% 得分65
+2026-04-24 13:31:33,297 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:33,305 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:33] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:31:38,670 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:38] "[33mGET /api/health HTTP/1.1[0m" 404 -
+2026-04-24 13:31:42,721 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:42] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:31:42,986 [INFO] ============================================================
+2026-04-24 13:31:42,986 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:31:42,987 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:31:42,987 [INFO] ============================================================
+2026-04-24 13:31:43,035 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:43] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:31:44,711 [INFO] [Step1] 涨幅2-9.9%候选池: 6 只
+2026-04-24 13:31:44,711 [INFO] [1/6] 分析 济川药业(600566) 涨幅+6.08%
+2026-04-24 13:31:45,014 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:45,014 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:45,014 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:31:45,014 [INFO]       黄金眼信号: 
+2026-04-24 13:31:45,215 [INFO] [2/6] 分析 华润微(688396) 涨幅+5.83%
+2026-04-24 13:31:45,571 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:45,571 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:45,572 [INFO]       缠论信号: 
+2026-04-24 13:31:45,572 [INFO]       黄金眼信号: 
+2026-04-24 13:31:45,772 [INFO] [3/6] 分析 中芯国际(688981) 涨幅+5.04%
+2026-04-24 13:31:46,082 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:46,082 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:46,083 [INFO]       缠论信号: 
+2026-04-24 13:31:46,083 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:31:46,283 [INFO] [4/6] 分析 豪威集团(603501) 涨幅+3.46%
+2026-04-24 13:31:46,609 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:46,609 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:46,609 [INFO]       缠论信号: 
+2026-04-24 13:31:46,610 [INFO]       黄金眼信号: 
+2026-04-24 13:31:46,810 [INFO] [5/6] 分析 华友钴业(603799) 涨幅+2.48%
+2026-04-24 13:31:47,121 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:31:47,121 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:47,121 [INFO]       缠论信号: 
+2026-04-24 13:31:47,121 [INFO]       黄金眼信号: 
+2026-04-24 13:31:47,322 [INFO] [6/6] 分析 澜起科技(688008) 涨幅+2.04%
+2026-04-24 13:31:47,649 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:31:47,649 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:47,649 [INFO]       缠论信号: 
+2026-04-24 13:31:47,649 [INFO]       黄金眼信号: 金钻起涨(3次)
+2026-04-24 13:31:47,849 [INFO] ============================================================
+2026-04-24 13:31:47,850 [INFO] 【选股完成】分析6只 | 共振通过6只
+2026-04-24 13:31:47,850 [INFO] ============================================================
+2026-04-24 13:31:47,850 [INFO] === 共振通过股票池 ===
+2026-04-24 13:31:47,850 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.08% 得分155
+2026-04-24 13:31:47,850 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:47,850 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.04% 得分147
+2026-04-24 13:31:47,850 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:47,850 [INFO]   [[标准共振★★☆]] 澜起科技(688008) 涨幅+2.04% 得分110
+2026-04-24 13:31:47,850 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:31:47,850 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.83% 得分97
+2026-04-24 13:31:47,850 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:47,850 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.48% 得分66
+2026-04-24 13:31:47,851 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:47,851 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.46% 得分65
+2026-04-24 13:31:47,851 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:31:47,861 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:47] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:31:54,260 [INFO] 127.0.0.1 - - [24/Apr/2026 13:31:54] "GET /api/deepscreen HTTP/1.1" 200 -
+2026-04-24 13:32:06,205 [INFO] 127.0.0.1 - - [24/Apr/2026 13:32:06] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:33:18,011 [INFO] 127.0.0.1 - - [24/Apr/2026 13:33:18] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:33:18,065 [INFO] 127.0.0.1 - - [24/Apr/2026 13:33:18] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 13:33:23,568 [INFO] 127.0.0.1 - - [24/Apr/2026 13:33:23] "GET /api/futures HTTP/1.1" 200 -
+2026-04-24 13:33:34,639 [INFO] 127.0.0.1 - - [24/Apr/2026 13:33:34] "GET /api/futures HTTP/1.1" 200 -
+2026-04-24 13:33:36,664 [INFO] 127.0.0.1 - - [24/Apr/2026 13:33:36] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:33:38,717 [INFO] 127.0.0.1 - - [24/Apr/2026 13:33:38] "GET /api/pool/status HTTP/1.1" 200 -
+2026-04-24 13:35:05,755 [INFO] ============================================================
+2026-04-24 13:35:05,755 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:35:05,755 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:35:05,755 [INFO] ============================================================
+2026-04-24 13:35:07,420 [INFO] [Step1] 涨幅2-9.9%候选池: 7 只
+2026-04-24 13:35:07,421 [INFO] [1/7] 分析 济川药业(600566) 涨幅+6.28%
+2026-04-24 13:35:07,725 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:35:07,725 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:07,725 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:35:07,725 [INFO]       黄金眼信号: 
+2026-04-24 13:35:07,925 [INFO] [2/7] 分析 华润微(688396) 涨幅+5.77%
+2026-04-24 13:35:08,253 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:35:08,253 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:08,253 [INFO]       缠论信号: 
+2026-04-24 13:35:08,253 [INFO]       黄金眼信号: 
+2026-04-24 13:35:08,454 [INFO] [3/7] 分析 中芯国际(688981) 涨幅+5.22%
+2026-04-24 13:35:08,748 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:35:08,748 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:35:08,748 [INFO]       缠论信号: 
+2026-04-24 13:35:08,748 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:35:08,949 [INFO] [4/7] 分析 豪威集团(603501) 涨幅+3.52%
+2026-04-24 13:35:09,238 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:35:09,239 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:09,239 [INFO]       缠论信号: 
+2026-04-24 13:35:09,239 [INFO]       黄金眼信号: 
+2026-04-24 13:35:09,439 [INFO] [5/7] 分析 华友钴业(603799) 涨幅+2.70%
+2026-04-24 13:35:09,726 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:35:09,726 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:09,726 [INFO]       缠论信号: 
+2026-04-24 13:35:09,726 [INFO]       黄金眼信号: 
+2026-04-24 13:35:09,927 [INFO] [6/7] 分析 澜起科技(688008) 涨幅+2.09%
+2026-04-24 13:35:10,222 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:35:10,222 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:35:10,222 [INFO]       缠论信号: 
+2026-04-24 13:35:10,222 [INFO]       黄金眼信号: 金钻起涨(2次)
+2026-04-24 13:35:10,422 [INFO] [7/7] 分析 贵州茅台(600519) 涨幅+2.01%
+2026-04-24 13:35:10,723 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:35:10,923 [INFO] ============================================================
+2026-04-24 13:35:10,924 [INFO] 【选股完成】分析7只 | 共振通过6只
+2026-04-24 13:35:10,924 [INFO] ============================================================
+2026-04-24 13:35:10,924 [INFO] === 共振通过股票池 ===
+2026-04-24 13:35:10,924 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.28% 得分155
+2026-04-24 13:35:10,924 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:10,924 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.22% 得分147
+2026-04-24 13:35:10,924 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:35:10,924 [INFO]   [[标准共振★★☆]] 澜起科技(688008) 涨幅+2.09% 得分110
+2026-04-24 13:35:10,924 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:35:10,924 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.77% 得分98
+2026-04-24 13:35:10,924 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:10,924 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.70% 得分66
+2026-04-24 13:35:10,924 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:10,924 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.52% 得分65
+2026-04-24 13:35:10,924 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:35:10,928 [INFO] 127.0.0.1 - - [24/Apr/2026 13:35:10] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:36:05,996 [INFO] ============================================================
+2026-04-24 13:36:05,997 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:36:05,997 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:36:05,997 [INFO] ============================================================
+2026-04-24 13:36:07,713 [INFO] [Step1] 涨幅2-9.9%候选池: 6 只
+2026-04-24 13:36:07,713 [INFO] [1/6] 分析 济川药业(600566) 涨幅+6.44%
+2026-04-24 13:36:08,045 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:36:08,045 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:08,045 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:36:08,045 [INFO]       黄金眼信号: 
+2026-04-24 13:36:08,246 [INFO] [2/6] 分析 华润微(688396) 涨幅+5.96%
+2026-04-24 13:36:08,583 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:36:08,584 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:08,584 [INFO]       缠论信号: 
+2026-04-24 13:36:08,584 [INFO]       黄金眼信号: 
+2026-04-24 13:36:08,785 [INFO] [3/6] 分析 中芯国际(688981) 涨幅+5.08%
+2026-04-24 13:36:09,114 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:36:09,114 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:36:09,114 [INFO]       缠论信号: 
+2026-04-24 13:36:09,114 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:36:09,315 [INFO] [4/6] 分析 豪威集团(603501) 涨幅+3.34%
+2026-04-24 13:36:09,663 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:36:09,663 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:09,663 [INFO]       缠论信号: 
+2026-04-24 13:36:09,663 [INFO]       黄金眼信号: 
+2026-04-24 13:36:09,864 [INFO] [5/6] 分析 华友钴业(603799) 涨幅+2.67%
+2026-04-24 13:36:10,154 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:36:10,154 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:10,154 [INFO]       缠论信号: 
+2026-04-24 13:36:10,154 [INFO]       黄金眼信号: 
+2026-04-24 13:36:10,355 [INFO] [6/6] 分析 贵州茅台(600519) 涨幅+2.06%
+2026-04-24 13:36:10,678 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:36:10,879 [INFO] ============================================================
+2026-04-24 13:36:10,879 [INFO] 【选股完成】分析6只 | 共振通过5只
+2026-04-24 13:36:10,880 [INFO] ============================================================
+2026-04-24 13:36:10,880 [INFO] === 共振通过股票池 ===
+2026-04-24 13:36:10,880 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.44% 得分155
+2026-04-24 13:36:10,880 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:10,880 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.08% 得分147
+2026-04-24 13:36:10,880 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:36:10,880 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.96% 得分98
+2026-04-24 13:36:10,880 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:10,880 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.67% 得分66
+2026-04-24 13:36:10,880 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:10,880 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.34% 得分65
+2026-04-24 13:36:10,881 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:36:10,889 [INFO] 127.0.0.1 - - [24/Apr/2026 13:36:10] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:45:09,175 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:45:13,027 [INFO] ============================================================
+2026-04-24 13:45:13,027 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:45:13,027 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:45:13,027 [INFO] ============================================================
+2026-04-24 13:45:14,912 [INFO] [Step1] 涨幅2-9.9%候选池: 6 只
+2026-04-24 13:45:14,912 [INFO] [1/6] 分析 济川药业(600566) 涨幅+5.96%
+2026-04-24 13:45:15,288 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:45:15,288 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:45:15,288 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:45:15,288 [INFO]       黄金眼信号: 
+2026-04-24 13:45:15,489 [INFO] [2/6] 分析 华润微(688396) 涨幅+5.20%
+2026-04-24 13:45:15,779 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:45:15,779 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:45:15,779 [INFO]       缠论信号: 
+2026-04-24 13:45:15,779 [INFO]       黄金眼信号: 
+2026-04-24 13:45:15,980 [INFO] [3/6] 分析 中芯国际(688981) 涨幅+5.08%
+2026-04-24 13:45:16,357 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:45:16,357 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:45:16,357 [INFO]       缠论信号: 
+2026-04-24 13:45:16,357 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:45:16,558 [INFO] [4/6] 分析 豪威集团(603501) 涨幅+3.16%
+2026-04-24 13:45:16,847 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:45:16,847 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:45:16,847 [INFO]       缠论信号: 
+2026-04-24 13:45:16,847 [INFO]       黄金眼信号: 
+2026-04-24 13:45:17,047 [INFO] [5/6] 分析 华友钴业(603799) 涨幅+2.96%
+2026-04-24 13:45:17,328 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:45:17,328 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:45:17,328 [INFO]       缠论信号: 
+2026-04-24 13:45:17,328 [INFO]       黄金眼信号: 
+2026-04-24 13:45:17,529 [INFO] [6/6] 分析 贵州茅台(600519) 涨幅+2.06%
+2026-04-24 13:45:17,826 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:45:18,026 [INFO] ============================================================
+2026-04-24 13:45:18,027 [INFO] 【选股完成】分析6只 | 共振通过5只
+2026-04-24 13:45:18,027 [INFO] ============================================================
+2026-04-24 13:45:18,027 [INFO] === 共振通过股票池 ===
+2026-04-24 13:45:18,027 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.96% 得分155
+2026-04-24 13:45:18,027 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:45:18,027 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+5.08% 得分147
+2026-04-24 13:45:18,027 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:45:18,027 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.20% 得分98
+2026-04-24 13:45:18,027 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:45:18,027 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.96% 得分66
+2026-04-24 13:45:18,027 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:45:18,027 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.16% 得分65
+2026-04-24 13:45:18,027 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:46:15,244 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:46:15,272 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:46:15,272 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:46:31,883 [INFO] 127.0.0.1 - - [24/Apr/2026 13:46:31] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-24 13:46:37,221 [INFO] 127.0.0.1 - - [24/Apr/2026 13:46:37] "GET / HTTP/1.1" 200 -
+2026-04-24 13:46:47,478 [INFO] 127.0.0.1 - - [24/Apr/2026 13:46:47] "[33mGET /api/watchlist HTTP/1.1[0m" 404 -
+2026-04-24 13:46:49,533 [INFO] 127.0.0.1 - - [24/Apr/2026 13:46:49] "[33mGET /api/portfolio HTTP/1.1[0m" 404 -
+2026-04-24 13:46:52,005 [INFO] 127.0.0.1 - - [24/Apr/2026 13:46:52] "GET /api/kline?code=000001 HTTP/1.1" 200 -
+2026-04-24 13:46:54,043 [INFO] 127.0.0.1 - - [24/Apr/2026 13:46:54] "[33mGET /api/ai/status HTTP/1.1[0m" 404 -
+2026-04-24 13:47:01,933 [INFO] 127.0.0.1 - - [24/Apr/2026 13:47:01] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:47:02,141 [INFO] 127.0.0.1 - - [24/Apr/2026 13:47:02] "[33mGET /api/daily HTTP/1.1[0m" 404 -
+2026-04-24 13:47:28,166 [INFO] 127.0.0.1 - - [24/Apr/2026 13:47:28] "GET / HTTP/1.1" 200 -
+2026-04-24 13:52:52,835 [INFO] ============================================================
+2026-04-24 13:52:52,837 [INFO] 127.0.0.1 - - [24/Apr/2026 13:52:52] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:52:52,837 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:52:52,838 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:52:52,838 [INFO] ============================================================
+2026-04-24 13:52:53,140 [INFO] 127.0.0.1 - - [24/Apr/2026 13:52:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-24 13:52:54,774 [INFO] [Step1] 涨幅2-9.9%候选池: 7 只
+2026-04-24 13:52:54,774 [INFO] [1/7] 分析 济川药业(600566) 涨幅+5.96%
+2026-04-24 13:52:55,111 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:52:55,112 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:55,112 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:52:55,112 [INFO]       黄金眼信号: 
+2026-04-24 13:52:55,312 [INFO] [2/7] 分析 华润微(688396) 涨幅+5.14%
+2026-04-24 13:52:55,642 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:52:55,642 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:55,642 [INFO]       缠论信号: 
+2026-04-24 13:52:55,642 [INFO]       黄金眼信号: 
+2026-04-24 13:52:55,843 [INFO] [3/7] 分析 中芯国际(688981) 涨幅+4.82%
+2026-04-24 13:52:56,205 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:52:56,205 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:52:56,205 [INFO]       缠论信号: 
+2026-04-24 13:52:56,205 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:52:56,406 [INFO] [4/7] 分析 华友钴业(603799) 涨幅+2.83%
+2026-04-24 13:52:56,747 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:52:56,747 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:56,747 [INFO]       缠论信号: 
+2026-04-24 13:52:56,747 [INFO]       黄金眼信号: 
+2026-04-24 13:52:56,948 [INFO] [5/7] 分析 豪威集团(603501) 涨幅+2.78%
+2026-04-24 13:52:57,292 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:52:57,292 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:57,292 [INFO]       缠论信号: 
+2026-04-24 13:52:57,292 [INFO]       黄金眼信号: 
+2026-04-24 13:52:57,493 [INFO] [6/7] 分析 万华化学(600309) 涨幅+2.22%
+2026-04-24 13:52:57,832 [INFO]   └─ ✅ [强力共振★★★]
+2026-04-24 13:52:57,832 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:52:57,832 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 13:52:57,832 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:52:58,033 [INFO] [7/7] 分析 贵州茅台(600519) 涨幅+2.01%
+2026-04-24 13:52:58,545 [INFO] 127.0.0.1 - - [24/Apr/2026 13:52:58] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 13:52:58,811 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:52:59,012 [INFO] ============================================================
+2026-04-24 13:52:59,012 [INFO] 【选股完成】分析7只 | 共振通过6只
+2026-04-24 13:52:59,012 [INFO] ============================================================
+2026-04-24 13:52:59,012 [INFO] === 共振通过股票池 ===
+2026-04-24 13:52:59,012 [INFO]   [[强力共振★★★]] 万华化学(600309) 涨幅+2.22% 得分159
+2026-04-24 13:52:59,012 [INFO]     缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:52:59,013 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.96% 得分155
+2026-04-24 13:52:59,013 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:59,013 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.82% 得分148
+2026-04-24 13:52:59,013 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:52:59,013 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.14% 得分98
+2026-04-24 13:52:59,013 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:59,013 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.83% 得分66
+2026-04-24 13:52:59,013 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:59,013 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.78% 得分51
+2026-04-24 13:52:59,013 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:52:59,042 [INFO] 127.0.0.1 - - [24/Apr/2026 13:52:59] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:53:05,886 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:05] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:53:35,496 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:35] "[36mGET / HTTP/1.1[0m" 304 -
+2026-04-24 13:53:35,598 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:35] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:53:35,760 [INFO] ============================================================
+2026-04-24 13:53:35,761 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:53:35,761 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:53:35,761 [INFO] ============================================================
+2026-04-24 13:53:35,960 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:35] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:53:35,961 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-24 13:53:37,440 [INFO] [Step1] 涨幅2-9.9%候选池: 7 只
+2026-04-24 13:53:37,440 [INFO] [1/7] 分析 济川药业(600566) 涨幅+6.04%
+2026-04-24 13:53:37,762 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:53:37,763 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:37,763 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:53:37,763 [INFO]       黄金眼信号: 
+2026-04-24 13:53:37,963 [INFO] [2/7] 分析 华润微(688396) 涨幅+5.09%
+2026-04-24 13:53:38,301 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:53:38,301 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:38,301 [INFO]       缠论信号: 
+2026-04-24 13:53:38,301 [INFO]       黄金眼信号: 
+2026-04-24 13:53:38,502 [INFO] [3/7] 分析 中芯国际(688981) 涨幅+4.71%
+2026-04-24 13:53:38,849 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:53:38,849 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:53:38,849 [INFO]       缠论信号: 
+2026-04-24 13:53:38,849 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:53:39,050 [INFO] [4/7] 分析 华友钴业(603799) 涨幅+2.83%
+2026-04-24 13:53:39,355 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:53:39,355 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:39,355 [INFO]       缠论信号: 
+2026-04-24 13:53:39,355 [INFO]       黄金眼信号: 
+2026-04-24 13:53:39,556 [INFO] [5/7] 分析 豪威集团(603501) 涨幅+2.66%
+2026-04-24 13:53:39,863 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:53:39,863 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:39,863 [INFO]       缠论信号: 
+2026-04-24 13:53:39,863 [INFO]       黄金眼信号: 
+2026-04-24 13:53:40,064 [INFO] [6/7] 分析 万华化学(600309) 涨幅+2.01%
+2026-04-24 13:53:40,378 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:53:40,379 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:40,379 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 13:53:40,379 [INFO]       黄金眼信号: 
+2026-04-24 13:53:40,579 [INFO] [7/7] 分析 贵州茅台(600519) 涨幅+2.00%
+2026-04-24 13:53:40,886 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:53:41,087 [INFO] ============================================================
+2026-04-24 13:53:41,087 [INFO] 【选股完成】分析7只 | 共振通过6只
+2026-04-24 13:53:41,087 [INFO] ============================================================
+2026-04-24 13:53:41,087 [INFO] === 共振通过股票池 ===
+2026-04-24 13:53:41,087 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.04% 得分155
+2026-04-24 13:53:41,087 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:41,087 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.71% 得分148
+2026-04-24 13:53:41,087 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:53:41,088 [INFO]   [[标准共振★★☆]] 万华化学(600309) 涨幅+2.01% 得分129
+2026-04-24 13:53:41,088 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:41,088 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.09% 得分98
+2026-04-24 13:53:41,088 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:41,088 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.83% 得分66
+2026-04-24 13:53:41,088 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:41,088 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.66% 得分51
+2026-04-24 13:53:41,088 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:53:41,096 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:41] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:53:50,194 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:50] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:53:51,552 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:51] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 13:53:58,483 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:58] "GET /api/futures HTTP/1.1" 200 -
+2026-04-24 13:53:59,751 [INFO] 127.0.0.1 - - [24/Apr/2026 13:53:59] "GET /api/pledger/stats HTTP/1.1" 200 -
+2026-04-24 13:54:00,011 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:00] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 13:54:11,419 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:11] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:54:11,738 [INFO] ============================================================
+2026-04-24 13:54:11,739 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:11] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:54:11,740 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:54:11,740 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:54:11,740 [INFO] ============================================================
+2026-04-24 13:54:11,987 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:11] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:54:13,439 [INFO] [Step1] 涨幅2-9.9%候选池: 7 只
+2026-04-24 13:54:13,439 [INFO] [1/7] 分析 济川药业(600566) 涨幅+6.08%
+2026-04-24 13:54:13,765 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:54:13,766 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:13,766 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:54:13,766 [INFO]       黄金眼信号: 
+2026-04-24 13:54:13,967 [INFO] [2/7] 分析 华润微(688396) 涨幅+5.18%
+2026-04-24 13:54:14,301 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:14,301 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:14,301 [INFO]       缠论信号: 
+2026-04-24 13:54:14,301 [INFO]       黄金眼信号: 
+2026-04-24 13:54:14,502 [INFO] [3/7] 分析 中芯国际(688981) 涨幅+4.72%
+2026-04-24 13:54:14,855 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:54:14,855 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:14,855 [INFO]       缠论信号: 
+2026-04-24 13:54:14,855 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:54:15,056 [INFO] [4/7] 分析 华友钴业(603799) 涨幅+2.83%
+2026-04-24 13:54:15,380 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:15,381 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:15,381 [INFO]       缠论信号: 
+2026-04-24 13:54:15,381 [INFO]       黄金眼信号: 
+2026-04-24 13:54:15,582 [INFO] [5/7] 分析 豪威集团(603501) 涨幅+2.68%
+2026-04-24 13:54:15,910 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:15,910 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:15,910 [INFO]       缠论信号: 
+2026-04-24 13:54:15,910 [INFO]       黄金眼信号: 
+2026-04-24 13:54:16,110 [INFO] [6/7] 分析 万华化学(600309) 涨幅+2.08%
+2026-04-24 13:54:16,432 [INFO]   └─ ✅ [强力共振★★★]
+2026-04-24 13:54:16,432 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:16,433 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 13:54:16,433 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:54:16,633 [INFO] [7/7] 分析 贵州茅台(600519) 涨幅+2.00%
+2026-04-24 13:54:16,958 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:54:17,159 [INFO] ============================================================
+2026-04-24 13:54:17,159 [INFO] 【选股完成】分析7只 | 共振通过6只
+2026-04-24 13:54:17,159 [INFO] ============================================================
+2026-04-24 13:54:17,159 [INFO] === 共振通过股票池 ===
+2026-04-24 13:54:17,159 [INFO]   [[强力共振★★★]] 万华化学(600309) 涨幅+2.08% 得分159
+2026-04-24 13:54:17,160 [INFO]     缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:17,160 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.08% 得分155
+2026-04-24 13:54:17,160 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:17,160 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.72% 得分148
+2026-04-24 13:54:17,160 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:17,160 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.18% 得分98
+2026-04-24 13:54:17,160 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:17,161 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.83% 得分66
+2026-04-24 13:54:17,161 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:17,161 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.68% 得分51
+2026-04-24 13:54:17,161 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:17,173 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:17] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:54:17,469 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:17] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 13:54:17,784 [INFO] ============================================================
+2026-04-24 13:54:17,785 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:17] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:54:17,786 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:54:17,786 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:54:17,787 [INFO] ============================================================
+2026-04-24 13:54:19,441 [INFO] [Step1] 涨幅2-9.9%候选池: 7 只
+2026-04-24 13:54:19,442 [INFO] [1/7] 分析 济川药业(600566) 涨幅+6.08%
+2026-04-24 13:54:19,775 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:54:19,775 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:19,775 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:54:19,775 [INFO]       黄金眼信号: 
+2026-04-24 13:54:19,976 [INFO] [2/7] 分析 华润微(688396) 涨幅+5.18%
+2026-04-24 13:54:20,308 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:20,309 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:20,309 [INFO]       缠论信号: 
+2026-04-24 13:54:20,309 [INFO]       黄金眼信号: 
+2026-04-24 13:54:20,510 [INFO] [3/7] 分析 中芯国际(688981) 涨幅+4.72%
+2026-04-24 13:54:20,844 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:54:20,844 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:20,844 [INFO]       缠论信号: 
+2026-04-24 13:54:20,844 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:54:21,045 [INFO] [4/7] 分析 华友钴业(603799) 涨幅+2.83%
+2026-04-24 13:54:21,402 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:21,402 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:21,402 [INFO]       缠论信号: 
+2026-04-24 13:54:21,402 [INFO]       黄金眼信号: 
+2026-04-24 13:54:21,603 [INFO] [5/7] 分析 豪威集团(603501) 涨幅+2.70%
+2026-04-24 13:54:21,942 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:21,942 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:21,942 [INFO]       缠论信号: 
+2026-04-24 13:54:21,942 [INFO]       黄金眼信号: 
+2026-04-24 13:54:22,143 [INFO] [6/7] 分析 万华化学(600309) 涨幅+2.11%
+2026-04-24 13:54:22,460 [INFO]   └─ ✅ [强力共振★★★]
+2026-04-24 13:54:22,460 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:22,461 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 13:54:22,461 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:54:22,661 [INFO] [7/7] 分析 贵州茅台(600519) 涨幅+2.00%
+2026-04-24 13:54:22,980 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:54:23,181 [INFO] ============================================================
+2026-04-24 13:54:23,181 [INFO] 【选股完成】分析7只 | 共振通过6只
+2026-04-24 13:54:23,181 [INFO] ============================================================
+2026-04-24 13:54:23,182 [INFO] === 共振通过股票池 ===
+2026-04-24 13:54:23,182 [INFO]   [[强力共振★★★]] 万华化学(600309) 涨幅+2.11% 得分159
+2026-04-24 13:54:23,182 [INFO]     缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:23,182 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.08% 得分155
+2026-04-24 13:54:23,182 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:23,182 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.72% 得分148
+2026-04-24 13:54:23,182 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:23,182 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.18% 得分98
+2026-04-24 13:54:23,182 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:23,182 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.83% 得分66
+2026-04-24 13:54:23,183 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:23,183 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.70% 得分51
+2026-04-24 13:54:23,183 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:23,193 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:23] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:54:44,589 [INFO] ============================================================
+2026-04-24 13:54:44,589 [INFO] 【三重共振选股】开始执行
+2026-04-24 13:54:44,589 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 13:54:44,590 [INFO] ============================================================
+2026-04-24 13:54:46,235 [INFO] [Step1] 涨幅2-9.9%候选池: 7 只
+2026-04-24 13:54:46,235 [INFO] [1/7] 分析 济川药业(600566) 涨幅+6.08%
+2026-04-24 13:54:46,574 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:54:46,574 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:46,574 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 13:54:46,574 [INFO]       黄金眼信号: 
+2026-04-24 13:54:46,775 [INFO] [2/7] 分析 华润微(688396) 涨幅+5.18%
+2026-04-24 13:54:47,113 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:47,114 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:47,114 [INFO]       缠论信号: 
+2026-04-24 13:54:47,114 [INFO]       黄金眼信号: 
+2026-04-24 13:54:47,314 [INFO] [3/7] 分析 中芯国际(688981) 涨幅+4.71%
+2026-04-24 13:54:47,690 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 13:54:47,690 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:47,691 [INFO]       缠论信号: 
+2026-04-24 13:54:47,691 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:54:47,891 [INFO] [4/7] 分析 华友钴业(603799) 涨幅+2.99%
+2026-04-24 13:54:48,241 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:48,241 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:48,241 [INFO]       缠论信号: 
+2026-04-24 13:54:48,241 [INFO]       黄金眼信号: 
+2026-04-24 13:54:48,442 [INFO] [5/7] 分析 豪威集团(603501) 涨幅+2.76%
+2026-04-24 13:54:48,798 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 13:54:48,798 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:48,798 [INFO]       缠论信号: 
+2026-04-24 13:54:48,798 [INFO]       黄金眼信号: 
+2026-04-24 13:54:48,999 [INFO] [6/7] 分析 万华化学(600309) 涨幅+2.11%
+2026-04-24 13:54:49,345 [INFO]   └─ ✅ [强力共振★★★]
+2026-04-24 13:54:49,345 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:49,345 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 13:54:49,345 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 13:54:49,546 [INFO] [7/7] 分析 贵州茅台(600519) 涨幅+2.02%
+2026-04-24 13:54:49,891 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 13:54:50,091 [INFO] ============================================================
+2026-04-24 13:54:50,092 [INFO] 【选股完成】分析7只 | 共振通过6只
+2026-04-24 13:54:50,092 [INFO] ============================================================
+2026-04-24 13:54:50,092 [INFO] === 共振通过股票池 ===
+2026-04-24 13:54:50,092 [INFO]   [[强力共振★★★]] 万华化学(600309) 涨幅+2.11% 得分159
+2026-04-24 13:54:50,092 [INFO]     缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:50,092 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.08% 得分155
+2026-04-24 13:54:50,092 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:50,092 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.71% 得分148
+2026-04-24 13:54:50,092 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 13:54:50,093 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.18% 得分98
+2026-04-24 13:54:50,093 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:50,093 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.99% 得分66
+2026-04-24 13:54:50,093 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:50,093 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.76% 得分51
+2026-04-24 13:54:50,094 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 13:54:50,104 [INFO] 127.0.0.1 - - [24/Apr/2026 13:54:50] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 13:55:14,544 [INFO] 127.0.0.1 - - [24/Apr/2026 13:55:14] "GET /api/deepscreen HTTP/1.1" 200 -
+2026-04-24 13:55:16,636 [INFO] 127.0.0.1 - - [24/Apr/2026 13:55:16] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 13:55:37,625 [INFO] 127.0.0.1 - - [24/Apr/2026 13:55:37] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 13:55:45,492 [INFO] 127.0.0.1 - - [24/Apr/2026 13:55:45] "GET /api/futures HTTP/1.1" 200 -
+2026-04-24 13:56:02,072 [INFO] 127.0.0.1 - - [24/Apr/2026 13:56:02] "GET /api/pledger/stats HTTP/1.1" 200 -
+2026-04-24 13:56:02,386 [INFO] 127.0.0.1 - - [24/Apr/2026 13:56:02] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 13:59:06,923 [INFO] 127.0.0.1 - - [24/Apr/2026 13:59:06] "[33mGET /api/backtest/strategies HTTP/1.1[0m" 404 -
+2026-04-24 13:59:13,402 [INFO] 127.0.0.1 - - [24/Apr/2026 13:59:13] "GET / HTTP/1.1" 200 -
+2026-04-24 13:59:28,300 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 13:59:28,605 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 13:59:28,605 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 13:59:35,981 [INFO] 127.0.0.1 - - [24/Apr/2026 13:59:35] "GET / HTTP/1.1" 200 -
+2026-04-24 13:59:38,032 [INFO] 127.0.0.1 - - [24/Apr/2026 13:59:38] "GET /api/backtest/strategies HTTP/1.1" 200 -
+2026-04-24 13:59:49,230 [INFO] 127.0.0.1 - - [24/Apr/2026 13:59:49] "POST /api/backtest/run HTTP/1.1" 200 -
+2026-04-24 13:59:52,330 [INFO] 127.0.0.1 - - [24/Apr/2026 13:59:52] "POST /api/backtest/compare HTTP/1.1" 200 -
+2026-04-24 13:59:55,299 [INFO] 127.0.0.1 - - [24/Apr/2026 13:59:55] "POST /api/backtest/optimize HTTP/1.1" 200 -
+2026-04-24 14:00:09,294 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:00:09,748 [INFO] 127.0.0.1 - - [24/Apr/2026 14:00:09] "GET / HTTP/1.1" 200 -
+2026-04-24 14:00:14,443 [INFO] ============================================================
+2026-04-24 14:00:14,444 [INFO] 【三重共振选股】开始执行
+2026-04-24 14:00:14,444 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 14:00:14,444 [INFO] ============================================================
+2026-04-24 14:00:16,306 [INFO] [Step1] 涨幅2-9.9%候选池: 6 只
+2026-04-24 14:00:16,306 [INFO] [1/6] 分析 济川药业(600566) 涨幅+6.12%
+2026-04-24 14:00:16,634 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:00:16,635 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:16,635 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 14:00:16,635 [INFO]       黄金眼信号: 
+2026-04-24 14:00:16,835 [INFO] [2/6] 分析 华润微(688396) 涨幅+4.76%
+2026-04-24 14:00:17,188 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:00:17,188 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:17,188 [INFO]       缠论信号: 
+2026-04-24 14:00:17,188 [INFO]       黄金眼信号: 
+2026-04-24 14:00:17,389 [INFO] [3/6] 分析 中芯国际(688981) 涨幅+4.52%
+2026-04-24 14:00:17,705 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:00:17,705 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:00:17,705 [INFO]       缠论信号: 
+2026-04-24 14:00:17,705 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:00:17,906 [INFO] [4/6] 分析 华友钴业(603799) 涨幅+2.88%
+2026-04-24 14:00:18,190 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:00:18,190 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:18,191 [INFO]       缠论信号: 
+2026-04-24 14:00:18,191 [INFO]       黄金眼信号: 
+2026-04-24 14:00:18,392 [INFO] [5/6] 分析 豪威集团(603501) 涨幅+2.73%
+2026-04-24 14:00:18,737 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:00:18,737 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:18,737 [INFO]       缠论信号: 
+2026-04-24 14:00:18,737 [INFO]       黄金眼信号: 
+2026-04-24 14:00:18,938 [INFO] [6/6] 分析 贵州茅台(600519) 涨幅+2.01%
+2026-04-24 14:00:19,277 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 14:00:19,478 [INFO] ============================================================
+2026-04-24 14:00:19,478 [INFO] 【选股完成】分析6只 | 共振通过5只
+2026-04-24 14:00:19,479 [INFO] ============================================================
+2026-04-24 14:00:19,479 [INFO] === 共振通过股票池 ===
+2026-04-24 14:00:19,479 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.12% 得分155
+2026-04-24 14:00:19,479 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:19,479 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.52% 得分148
+2026-04-24 14:00:19,479 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:00:19,479 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+4.76% 得分98
+2026-04-24 14:00:19,479 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:19,480 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.88% 得分67
+2026-04-24 14:00:19,480 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:19,480 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.73% 得分51
+2026-04-24 14:00:19,480 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:00:44,739 [INFO] 127.0.0.1 - - [24/Apr/2026 14:00:44] "GET / HTTP/1.1" 200 -
+2026-04-24 14:01:10,585 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:10] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 14:01:18,576 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:18] "GET /api/futures HTTP/1.1" 200 -
+2026-04-24 14:01:38,736 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:38] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 14:01:39,985 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:39] "GET /api/pledger/stats HTTP/1.1" 200 -
+2026-04-24 14:01:40,025 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:40] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 14:01:40,298 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:40] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 14:01:40,338 [INFO] ============================================================
+2026-04-24 14:01:40,340 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:40] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 14:01:40,340 [INFO] 【三重共振选股】开始执行
+2026-04-24 14:01:40,341 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 14:01:40,341 [INFO] ============================================================
+2026-04-24 14:01:42,181 [INFO] [Step1] 涨幅2-9.9%候选池: 8 只
+2026-04-24 14:01:42,182 [INFO] [1/8] 分析 济川药业(600566) 涨幅+6.12%
+2026-04-24 14:01:42,510 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:01:42,510 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:42,510 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 14:01:42,510 [INFO]       黄金眼信号: 
+2026-04-24 14:01:42,710 [INFO] [2/8] 分析 华润微(688396) 涨幅+4.88%
+2026-04-24 14:01:43,045 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:01:43,045 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:43,045 [INFO]       缠论信号: 
+2026-04-24 14:01:43,045 [INFO]       黄金眼信号: 
+2026-04-24 14:01:43,246 [INFO] [3/8] 分析 中芯国际(688981) 涨幅+4.63%
+2026-04-24 14:01:43,563 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:01:43,564 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:43,564 [INFO]       缠论信号: 
+2026-04-24 14:01:43,564 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:01:43,764 [INFO] [4/8] 分析 华友钴业(603799) 涨幅+2.97%
+2026-04-24 14:01:44,125 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:01:44,125 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:44,125 [INFO]       缠论信号: 
+2026-04-24 14:01:44,125 [INFO]       黄金眼信号: 
+2026-04-24 14:01:44,326 [INFO] [5/8] 分析 豪威集团(603501) 涨幅+2.72%
+2026-04-24 14:01:44,708 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:01:44,708 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:44,708 [INFO]       缠论信号: 
+2026-04-24 14:01:44,708 [INFO]       黄金眼信号: 
+2026-04-24 14:01:44,909 [INFO] [6/8] 分析 天通股份(600330) 涨幅+2.07%
+2026-04-24 14:01:45,222 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:01:45,222 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:45,222 [INFO]       缠论信号: 
+2026-04-24 14:01:45,222 [INFO]       黄金眼信号: 金钻起涨(4次)
+2026-04-24 14:01:45,423 [INFO] [7/8] 分析 万华化学(600309) 涨幅+2.04%
+2026-04-24 14:01:45,776 [INFO]   └─ ✅ [强力共振★★★]
+2026-04-24 14:01:45,777 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:45,777 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 14:01:45,777 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:01:45,977 [INFO] [8/8] 分析 贵州茅台(600519) 涨幅+2.01%
+2026-04-24 14:01:46,304 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 14:01:46,505 [INFO] ============================================================
+2026-04-24 14:01:46,506 [INFO] 【选股完成】分析8只 | 共振通过7只
+2026-04-24 14:01:46,506 [INFO] ============================================================
+2026-04-24 14:01:46,506 [INFO] === 共振通过股票池 ===
+2026-04-24 14:01:46,506 [INFO]   [[强力共振★★★]] 万华化学(600309) 涨幅+2.04% 得分159
+2026-04-24 14:01:46,506 [INFO]     缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:46,506 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.12% 得分155
+2026-04-24 14:01:46,506 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:46,506 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.63% 得分148
+2026-04-24 14:01:46,507 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:46,507 [INFO]   [[标准共振★★☆]] 天通股份(600330) 涨幅+2.07% 得分110
+2026-04-24 14:01:46,507 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:46,507 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+4.88% 得分98
+2026-04-24 14:01:46,507 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:46,507 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+2.97% 得分67
+2026-04-24 14:01:46,507 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:46,507 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.72% 得分51
+2026-04-24 14:01:46,508 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:46,526 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:46] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 14:01:47,687 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:47] "GET /api/market HTTP/1.1" 200 -
+2026-04-24 14:01:47,952 [INFO] ============================================================
+2026-04-24 14:01:47,953 [INFO] 【三重共振选股】开始执行
+2026-04-24 14:01:47,953 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 14:01:47,953 [INFO] ============================================================
+2026-04-24 14:01:48,004 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:48] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 14:01:49,654 [INFO] [Step1] 涨幅2-9.9%候选池: 8 只
+2026-04-24 14:01:49,655 [INFO] [1/8] 分析 济川药业(600566) 涨幅+6.16%
+2026-04-24 14:01:50,000 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:01:50,001 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:50,001 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 14:01:50,001 [INFO]       黄金眼信号: 
+2026-04-24 14:01:50,202 [INFO] [2/8] 分析 华润微(688396) 涨幅+4.86%
+2026-04-24 14:01:50,555 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:01:50,555 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:50,555 [INFO]       缠论信号: 
+2026-04-24 14:01:50,555 [INFO]       黄金眼信号: 
+2026-04-24 14:01:50,756 [INFO] [3/8] 分析 中芯国际(688981) 涨幅+4.67%
+2026-04-24 14:01:51,076 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:01:51,076 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:51,076 [INFO]       缠论信号: 
+2026-04-24 14:01:51,076 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:01:51,277 [INFO] [4/8] 分析 华友钴业(603799) 涨幅+3.01%
+2026-04-24 14:01:51,623 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:01:51,623 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:51,623 [INFO]       缠论信号: 
+2026-04-24 14:01:51,624 [INFO]       黄金眼信号: 
+2026-04-24 14:01:51,825 [INFO] [5/8] 分析 豪威集团(603501) 涨幅+2.73%
+2026-04-24 14:01:52,130 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:01:52,130 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:52,131 [INFO]       缠论信号: 
+2026-04-24 14:01:52,131 [INFO]       黄金眼信号: 
+2026-04-24 14:01:52,331 [INFO] [6/8] 分析 天通股份(600330) 涨幅+2.03%
+2026-04-24 14:01:52,661 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:01:52,661 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:52,661 [INFO]       缠论信号: 
+2026-04-24 14:01:52,661 [INFO]       黄金眼信号: 金钻起涨(4次)
+2026-04-24 14:01:52,862 [INFO] [7/8] 分析 贵州茅台(600519) 涨幅+2.02%
+2026-04-24 14:01:53,200 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 14:01:53,401 [INFO] [8/8] 分析 万华化学(600309) 涨幅+2.00%
+2026-04-24 14:01:53,726 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼✅)
+2026-04-24 14:01:53,927 [INFO] ============================================================
+2026-04-24 14:01:53,927 [INFO] 【选股完成】分析8只 | 共振通过6只
+2026-04-24 14:01:53,928 [INFO] ============================================================
+2026-04-24 14:01:53,928 [INFO] === 共振通过股票池 ===
+2026-04-24 14:01:53,928 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.16% 得分155
+2026-04-24 14:01:53,928 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:53,928 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.67% 得分148
+2026-04-24 14:01:53,928 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:53,929 [INFO]   [[标准共振★★☆]] 天通股份(600330) 涨幅+2.03% 得分110
+2026-04-24 14:01:53,929 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:01:53,929 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+4.86% 得分98
+2026-04-24 14:01:53,929 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:53,929 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+3.01% 得分77
+2026-04-24 14:01:53,929 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:53,930 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+2.73% 得分51
+2026-04-24 14:01:53,930 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:01:53,944 [INFO] 127.0.0.1 - - [24/Apr/2026 14:01:53] "GET /api/prescreen HTTP/1.1" 200 -
+2026-04-24 14:06:52,402 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:07:32,186 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:07:32,527 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 14:07:32,527 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 14:07:40,591 [INFO] 127.0.0.1 - - [24/Apr/2026 14:07:40] "GET /api/backtest/strategies HTTP/1.1" 200 -
+2026-04-24 14:07:58,859 [INFO] 127.0.0.1 - - [24/Apr/2026 14:07:58] "POST /api/backtest/run HTTP/1.1" 200 -
+2026-04-24 14:08:01,123 [INFO] 127.0.0.1 - - [24/Apr/2026 14:08:01] "POST /api/backtest/run HTTP/1.1" 200 -
+2026-04-24 14:08:03,164 [INFO] 127.0.0.1 - - [24/Apr/2026 14:08:03] "GET /api/strategy/list HTTP/1.1" 200 -
+2026-04-24 14:08:10,630 [ERROR] Exception on /api/strategy/generate [POST]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 327, in api_strategy_generate
+    result = _ai_strategy_api['generate'](idea)
+  File "D:\QuantCore\backtest\strategy_generator.py", line 305, in _api_generate
+    reg = register_strategy(result['strategy'])
+  File "D:\QuantCore\backtest\strategy_generator.py", line 206, in register_strategy
+    for pname, pdefault in strategy_class.params:
+                           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'type' object is not iterable
+2026-04-24 14:08:10,638 [INFO] 127.0.0.1 - - [24/Apr/2026 14:08:10] "[35m[1mPOST /api/strategy/generate HTTP/1.1[0m" 500 -
+2026-04-24 14:08:36,731 [ERROR] Exception on /api/strategy/generate [POST]
+Traceback (most recent call last):
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\dqgege\scoop\apps\python\current\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\QuantCore\server.py", line 327, in api_strategy_generate
+    result = _ai_strategy_api['generate'](idea)
+  File "D:\QuantCore\backtest\strategy_generator.py", line 305, in _api_generate
+    reg = register_strategy(result['strategy'])
+  File "D:\QuantCore\backtest\strategy_generator.py", line 206, in register_strategy
+    for pname, pdefault in strategy_class.params:
+                           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'type' object is not iterable
+2026-04-24 14:08:36,736 [INFO] 127.0.0.1 - - [24/Apr/2026 14:08:36] "[35m[1mPOST /api/strategy/generate HTTP/1.1[0m" 500 -
+2026-04-24 14:09:37,794 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:09:38,002 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 14:09:38,002 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 14:10:22,076 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:10:22,263 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 14:10:22,263 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 14:10:34,886 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:10:35,105 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 14:10:35,105 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 14:13:07,702 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:13:08,273 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-24 14:13:08,273 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-24 14:13:30,379 [INFO] 127.0.0.1 - - [24/Apr/2026 14:13:30] "GET /api/backtest/strategies HTTP/1.1" 200 -
+2026-04-24 14:13:33,100 [INFO] 127.0.0.1 - - [24/Apr/2026 14:13:33] "POST /api/backtest/run HTTP/1.1" 200 -
+2026-04-24 14:13:35,419 [INFO] 127.0.0.1 - - [24/Apr/2026 14:13:35] "POST /api/backtest/run HTTP/1.1" 200 -
+2026-04-24 14:13:37,472 [INFO] 127.0.0.1 - - [24/Apr/2026 14:13:37] "GET /api/strategy/list HTTP/1.1" 200 -
+2026-04-24 14:13:44,972 [INFO] 127.0.0.1 - - [24/Apr/2026 14:13:44] "POST /api/strategy/generate HTTP/1.1" 200 -
+2026-04-24 14:13:47,013 [INFO] 127.0.0.1 - - [24/Apr/2026 14:13:47] "GET /api/backtest/strategies HTTP/1.1" 200 -
+2026-04-24 14:15:27,055 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:15:31,077 [INFO] ============================================================
+2026-04-24 14:15:31,078 [INFO] 【三重共振选股】开始执行
+2026-04-24 14:15:31,078 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 14:15:31,078 [INFO] ============================================================
+2026-04-24 14:15:32,892 [INFO] [Step1] 涨幅2-9.9%候选池: 8 只
+2026-04-24 14:15:32,893 [INFO] [1/8] 分析 济川药业(600566) 涨幅+6.08%
+2026-04-24 14:15:33,235 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:15:33,235 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:15:33,235 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 14:15:33,235 [INFO]       黄金眼信号: 
+2026-04-24 14:15:33,436 [INFO] [2/8] 分析 华润微(688396) 涨幅+5.31%
+2026-04-24 14:15:33,755 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:15:33,755 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:15:33,755 [INFO]       缠论信号: 
+2026-04-24 14:15:33,755 [INFO]       黄金眼信号: 
+2026-04-24 14:15:33,956 [INFO] [3/8] 分析 中芯国际(688981) 涨幅+4.99%
+2026-04-24 14:15:34,301 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:15:34,301 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:34,301 [INFO]       缠论信号: 
+2026-04-24 14:15:34,301 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:15:34,502 [INFO] [4/8] 分析 华友钴业(603799) 涨幅+4.40%
+2026-04-24 14:15:34,886 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:15:34,887 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:15:34,887 [INFO]       缠论信号: 
+2026-04-24 14:15:34,887 [INFO]       黄金眼信号: 
+2026-04-24 14:15:35,087 [INFO] [5/8] 分析 豪威集团(603501) 涨幅+3.13%
+2026-04-24 14:15:35,435 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:15:35,435 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:15:35,435 [INFO]       缠论信号: 
+2026-04-24 14:15:35,436 [INFO]       黄金眼信号: 
+2026-04-24 14:15:35,636 [INFO] [6/8] 分析 天通股份(600330) 涨幅+2.46%
+2026-04-24 14:15:35,973 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:15:35,973 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:35,973 [INFO]       缠论信号: 
+2026-04-24 14:15:35,973 [INFO]       黄金眼信号: 金钻起涨(4次)
+2026-04-24 14:15:36,174 [INFO] [7/8] 分析 澜起科技(688008) 涨幅+2.38%
+2026-04-24 14:15:36,507 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:15:36,508 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:36,508 [INFO]       缠论信号: 
+2026-04-24 14:15:36,508 [INFO]       黄金眼信号: 金钻起涨(3次)
+2026-04-24 14:15:36,709 [INFO] [8/8] 分析 万华化学(600309) 涨幅+2.12%
+2026-04-24 14:15:37,039 [INFO]   └─ ✅ [强力共振★★★]
+2026-04-24 14:15:37,039 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:37,039 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 14:15:37,040 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:15:37,240 [INFO] ============================================================
+2026-04-24 14:15:37,241 [INFO] 【选股完成】分析8只 | 共振通过8只
+2026-04-24 14:15:37,241 [INFO] ============================================================
+2026-04-24 14:15:37,241 [INFO] === 共振通过股票池 ===
+2026-04-24 14:15:37,241 [INFO]   [[强力共振★★★]] 万华化学(600309) 涨幅+2.12% 得分160
+2026-04-24 14:15:37,241 [INFO]     缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:37,241 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+6.08% 得分155
+2026-04-24 14:15:37,241 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:15:37,242 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.99% 得分148
+2026-04-24 14:15:37,242 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:37,242 [INFO]   [[标准共振★★☆]] 天通股份(600330) 涨幅+2.46% 得分110
+2026-04-24 14:15:37,242 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:37,242 [INFO]   [[标准共振★★☆]] 澜起科技(688008) 涨幅+2.38% 得分110
+2026-04-24 14:15:37,242 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:15:37,242 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+5.31% 得分99
+2026-04-24 14:15:37,242 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:15:37,242 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+4.40% 得分78
+2026-04-24 14:15:37,243 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:15:37,243 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.13% 得分67
+2026-04-24 14:15:37,243 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:16:08,141 [INFO] 127.0.0.1 - - [24/Apr/2026 14:16:08] "GET / HTTP/1.1" 200 -
+2026-04-24 14:22:13,106 [INFO] 127.0.0.1 - - [24/Apr/2026 14:22:13] "GET / HTTP/1.1" 200 -
+2026-04-24 14:22:16,488 [INFO] 127.0.0.1 - - [24/Apr/2026 14:22:16] "GET /api/positions HTTP/1.1" 200 -
+2026-04-24 14:22:18,035 [INFO] 127.0.0.1 - - [24/Apr/2026 14:22:18] "GET /api/trades HTTP/1.1" 200 -
+2026-04-24 14:22:25,776 [INFO] 127.0.0.1 - - [24/Apr/2026 14:22:25] "GET /api/futures HTTP/1.1" 200 -
+2026-04-24 14:30:13,288 [INFO] [OK] 缠论 + 黄金眼模块加载成功
+2026-04-24 14:30:17,578 [INFO] ============================================================
+2026-04-24 14:30:17,578 [INFO] 【三重共振选股】开始执行
+2026-04-24 14:30:17,579 [INFO] 筛选条件：涨幅2-9.9% + 五维共振 + 缠论买点 + 黄金眼确认
+2026-04-24 14:30:17,579 [INFO] ============================================================
+2026-04-24 14:30:19,406 [INFO] [Step1] 涨幅2-9.9%候选池: 8 只
+2026-04-24 14:30:19,406 [INFO] [1/8] 分析 济川药业(600566) 涨幅+5.84%
+2026-04-24 14:30:19,763 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:30:19,763 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:30:19,763 [INFO]       缠论信号: 一买(2次), 一买AAA(2次), 类二买(10次), 三买(1次)
+2026-04-24 14:30:19,763 [INFO]       黄金眼信号: 
+2026-04-24 14:30:19,964 [INFO] [2/8] 分析 中芯国际(688981) 涨幅+4.96%
+2026-04-24 14:30:20,286 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:30:20,286 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:30:20,286 [INFO]       缠论信号: 
+2026-04-24 14:30:20,286 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:30:20,486 [INFO] [3/8] 分析 华润微(688396) 涨幅+4.71%
+2026-04-24 14:30:20,834 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:30:20,834 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:30:20,834 [INFO]       缠论信号: 
+2026-04-24 14:30:20,834 [INFO]       黄金眼信号: 
+2026-04-24 14:30:21,034 [INFO] [4/8] 分析 华友钴业(603799) 涨幅+4.42%
+2026-04-24 14:30:21,359 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:30:21,359 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:30:21,360 [INFO]       缠论信号: 
+2026-04-24 14:30:21,360 [INFO]       黄金眼信号: 
+2026-04-24 14:30:21,560 [INFO] [5/8] 分析 豪威集团(603501) 涨幅+3.40%
+2026-04-24 14:30:21,890 [INFO]   └─ ✅ [关注★☆☆]
+2026-04-24 14:30:21,890 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:30:21,890 [INFO]       缠论信号: 
+2026-04-24 14:30:21,890 [INFO]       黄金眼信号: 
+2026-04-24 14:30:22,091 [INFO] [6/8] 分析 澜起科技(688008) 涨幅+2.85%
+2026-04-24 14:30:22,406 [INFO]   └─ ✅ [标准共振★★☆]
+2026-04-24 14:30:22,406 [INFO]       五维: 通过 | 缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:30:22,406 [INFO]       缠论信号: 
+2026-04-24 14:30:22,406 [INFO]       黄金眼信号: 金钻起涨(3次)
+2026-04-24 14:30:22,606 [INFO] [7/8] 分析 贵州茅台(600519) 涨幅+2.17%
+2026-04-24 14:30:22,950 [INFO]   └─ ❌ 未通过 (五维❌ 缠论✅ 黄金眼❌)
+2026-04-24 14:30:23,150 [INFO] [8/8] 分析 万华化学(600309) 涨幅+2.09%
+2026-04-24 14:30:23,491 [INFO]   └─ ✅ [强力共振★★★]
+2026-04-24 14:30:23,492 [INFO]       五维: 通过 | 缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:30:23,492 [INFO]       缠论信号: 一买(1次), 类二买(3次), 二买(2次), 三买(1次)
+2026-04-24 14:30:23,492 [INFO]       黄金眼信号: 金钻起涨(1次)
+2026-04-24 14:30:23,692 [INFO] ============================================================
+2026-04-24 14:30:23,693 [INFO] 【选股完成】分析8只 | 共振通过7只
+2026-04-24 14:30:23,693 [INFO] ============================================================
+2026-04-24 14:30:23,693 [INFO] === 共振通过股票池 ===
+2026-04-24 14:30:23,693 [INFO]   [[强力共振★★★]] 万华化学(600309) 涨幅+2.09% 得分160
+2026-04-24 14:30:23,693 [INFO]     缠论: 缠论买点有效 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:30:23,693 [INFO]   [[标准共振★★☆]] 济川药业(600566) 涨幅+5.84% 得分155
+2026-04-24 14:30:23,694 [INFO]     缠论: 缠论买点有效 | 黄金眼: 无黄金眼信号
+2026-04-24 14:30:23,694 [INFO]   [[标准共振★★☆]] 中芯国际(688981) 涨幅+4.96% 得分149
+2026-04-24 14:30:23,694 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:30:23,694 [INFO]   [[标准共振★★☆]] 澜起科技(688008) 涨幅+2.85% 得分111
+2026-04-24 14:30:23,695 [INFO]     缠论: 无买点 | 黄金眼: 黄金眼买入确认
+2026-04-24 14:30:23,695 [INFO]   [[关注★☆☆]] 华润微(688396) 涨幅+4.71% 得分99
+2026-04-24 14:30:23,695 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:30:23,695 [INFO]   [[关注★☆☆]] 华友钴业(603799) 涨幅+4.42% 得分79
+2026-04-24 14:30:23,695 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号
+2026-04-24 14:30:23,695 [INFO]   [[关注★☆☆]] 豪威集团(603501) 涨幅+3.40% 得分68
+2026-04-24 14:30:23,696 [INFO]     缠论: 无买点 | 黄金眼: 无黄金眼信号

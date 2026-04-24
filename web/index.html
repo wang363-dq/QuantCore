@@ -75,6 +75,7 @@ input:focus, select:focus { outline: none; border-color: #58a6ff; }
     <div class="tab" onclick="switchTab('screening')">🔍 选股</div>
     <div class="tab" onclick="switchTab('positions')">📋 持仓池</div>
     <div class="tab" onclick="switchTab('futures')">🔄 期货套利</div>
+    <div class="tab" onclick="switchTab('strategy')">🧪 策略</div>
     <div class="tab" onclick="switchTab('stats')">📈 统计</div>
   </div>
 </div>
@@ -139,6 +140,84 @@ input:focus, select:focus { outline: none; border-color: #58a6ff; }
         <input type="text" id="tradeStrategy" placeholder="策略" style="width:100px" value="手动">
         <button class="btn btn-primary" onclick="submitTrade()">开仓</button>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Page 6: 策略工作台 ===== -->
+<div id="page-strategy" class="page">
+  <div class="flex-between mb-8">
+    <h3>🧪 策略回测工作台</h3>
+    <div>
+      <button class="btn btn-primary" onclick="loadStrategyList()">📋 查看策略</button>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>⚙️ 参数设置</h3>
+      <div class="mb-8">
+        <label style="font-size:12px;color:#8b949e;">股票代码</label><br>
+        <input type="text" id="btSymbol" value="000001" style="width:100px;">
+        <label style="font-size:12px;color:#8b949e;margin-left:8px;">策略</label>
+        <select id="btStrategy" style="width:130px;">
+          <option value="double_ma">双均线</option>
+          <option value="rsi">RSI</option>
+          <option value="bollinger">布林带</option>
+          <option value="macd">MACD</option>
+          <option value="multi">多策略共振</option>
+          <option value="golden_eye">黄金眼</option>
+          <option value="chan">缠论</option>
+        </select>
+      </div>
+      <div class="mb-8">
+        <label style="font-size:12px;color:#8b949e;">开始日期</label>
+        <input type="date" id="btStart" value="2025-01-01" style="width:140px;">
+        <label style="font-size:12px;color:#8b949e;margin-left:8px;">结束日期</label>
+        <input type="date" id="btEnd" style="width:140px;">
+        <label style="font-size:12px;color:#8b949e;margin-left:8px;">资金(万)</label>
+        <input type="number" id="btCash" value="50" style="width:70px;">
+      </div>
+      <div id="strategyParams" class="mb-8">
+        <p style="color:#8b949e;font-size:12px;">选择策略后自动加载参数...</p>
+      </div>
+      <div class="flex gap-8">
+        <button class="btn btn-primary" onclick="runBacktest()">▶ 运行回测</button>
+        <button class="btn btn-primary" onclick="runCompare()">📊 五策略对比</button>
+        <button class="btn btn-primary" onclick="runOptimize()">🔧 参数优化</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>📊 回测结果</h3>
+      <div id="backtestResult" style="font-size:13px;">
+        <p style="color:#8b949e;">点击「运行回测」查看结果</p>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>📈 多策略对比</h3>
+    <div id="compareResult" style="min-height:100px;">
+      <p style="color:#8b949e;font-size:12px;">点击「五策略对比」查看</p>
+    </div>
+  </div>
+  <div class="card">
+    <h3>🔧 参数扫描</h3>
+    <div id="optimizeResult" style="min-height:100px;">
+      <p style="color:#8b949e;font-size:12px;">选择一个参数，点击「参数优化」查看不同参数下的表现</p>
+    </div>
+  </div>
+  <div class="card">
+    <h3>🤖 AI策略生成</h3>
+    <p style="font-size:12px;color:#8b949e;margin-bottom:8px;">用文字描述你的策略思路，AI帮你生成可回测的代码</p>
+    <div class="flex gap-8 mb-8">
+      <textarea id="aiStrategyIdea" placeholder="例如：当5日均线上穿20日均线且RSI小于30时买入，持仓到RSI大于70或跌破60日均线时卖出..."
+        style="flex:1;height:60px;resize:vertical;background:#0d1117;border:1px solid #30363d;color:#c9d1d9;border-radius:6px;padding:8px;font-size:13px;"></textarea>
+    </div>
+    <div class="flex gap-8" style="margin-bottom:12px;">
+      <button class="btn btn-primary" onclick="generateAIStrategy()">🧪 生成策略</button>
+      <button class="btn btn-primary" onclick="loadGeneratedStrategies()">📋 查看已生成</button>
+    </div>
+    <div id="aiStrategyResult" style="">
+      <p style="color:#8b949e;font-size:12px;">输入策略想法，点击「生成策略」...</p>
     </div>
   </div>
 </div>
@@ -495,8 +574,314 @@ function closeKline() {
   Plotly.purge('klineChart');
 }
 
+// ===== 策略工作台 =====
+
+let currentStrategyParams = null;
+
+function setDateDefaults() {
+  const now = new Date();
+  document.getElementById('btEnd').value = now.toISOString().split('T')[0];
+}
+
+async function loadStrategyList() {
+  try {
+    const r = await fetch('/api/backtest/strategies');
+    const d = await r.json();
+    let html = '<table><thead><tr><th>策略</th><th>参数</th></tr></thead><tbody>';
+    for (const [key, info] of Object.entries(d)) {
+      const paramDescs = Object.entries(info.params || {}).map(([k, v]) =>
+        `${k}=${v.default} (${v.min}~${v.max})`
+      ).join(', ');
+      html += `<tr><td><strong>${info.name}</strong></td><td style="font-size:11px;color:#8b949e;">${paramDescs || '-'}</td></tr>`;
+    }
+    html += '</tbody></table>';
+    document.getElementById('backtestResult').innerHTML = html;
+  } catch(e) {
+    document.getElementById('backtestResult').innerHTML = '<p class="down">加载失败: ' + e.message + '</p>';
+  }
+}
+
+function loadStrategyParams() {
+  const key = document.getElementById('btStrategy').value;
+  // 硬编码参数定义，避免多一次请求
+  const paramDefs = {
+    double_ma: { name: '双均线', params: {
+      short_period: {default: 10, min: 5, max: 60, step: 5},
+      long_period: {default: 30, min: 20, max: 120, step: 10},
+      stop_loss: {default: 0.05, min: 0.01, max: 0.2, step: 0.01},
+      take_profit: {default: 0.10, min: 0.02, max: 0.3, step: 0.01},
+    }},
+    rsi: { name: 'RSI', params: {
+      rsi_period: {default: 14, min: 6, max: 30, step: 2},
+      rsi_buy: {default: 30, min: 10, max: 40, step: 5},
+      rsi_sell: {default: 70, min: 60, max: 90, step: 5},
+    }},
+    bollinger: { name: '布林带', params: {
+      period: {default: 20, min: 5, max: 50, step: 5},
+      devfactor: {default: 2.0, min: 1.0, max: 3.0, step: 0.5},
+    }},
+    macd: { name: 'MACD', params: {
+      fast_period: {default: 12, min: 5, max: 30, step: 1},
+      slow_period: {default: 26, min: 15, max: 50, step: 1},
+      signal_period: {default: 9, min: 5, max: 20, step: 1},
+    }},
+    multi: { name: '多策略共振', params: {
+      ma_period: {default: 20, min: 10, max: 60, step: 5},
+      rsi_period: {default: 14, min: 6, max: 30, step: 2},
+      volume_threshold: {default: 1.5, min: 1.0, max: 5.0, step: 0.5},
+    }},
+    golden_eye: { name: '黄金眼', params: {
+      ma_period: {default: 60, min: 20, max: 120, step: 10},
+      var_period: {default: 23, min: 10, max: 60, step: 5},
+      vol_ratio_threshold: {default: 1.2, min: 1.0, max: 3.0, step: 0.2},
+      trend_deviation: {default: 0.015, min: 0.005, max: 0.05, step: 0.005},
+    }},
+    chan: { name: '缠论', params: {
+      fractal_bars: {default: 2, min: 1, max: 5, step: 1},
+      breakout_bars: {default: 3, min: 0, max: 10, step: 1},
+      ma_filter: {default: 60, min: 20, max: 120, step: 10},
+    }},
+  };
+  const def = paramDefs[key];
+  if (!def) { document.getElementById('strategyParams').innerHTML = ''; return; }
+  let html = '<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">';
+  for (const [k, v] of Object.entries(def.params)) {
+    html += `<div><label style="font-size:11px;color:#8b949e;">${k}</label><br>`;
+    html += `<input type="number" id="p_${k}" value="${v.default}" min="${v.min}" max="${v.max}" step="${v.step}" style="width:90px;"></div>`;
+  }
+  html += '</div>';
+  document.getElementById('strategyParams').innerHTML = html;
+}
+
+function getParamsFromForm() {
+  const inputs = document.querySelectorAll('#strategyParams input[id^="p_"]');
+  const params = {};
+  inputs.forEach(inp => {
+    const name = inp.id.replace('p_', '');
+    const val = parseFloat(inp.value);
+    if (!isNaN(val)) params[name] = val;
+  });
+  return params;
+}
+
+async function runBacktest() {
+  const symbol = document.getElementById('btSymbol').value.trim() || '000001';
+  const strategy = document.getElementById('btStrategy').value;
+  const start = document.getElementById('btStart').value;
+  const end = document.getElementById('btEnd').value;
+  const cash = parseFloat(document.getElementById('btCash').value) * 10000 || 500000;
+  const params = getParamsFromForm();
+
+  document.getElementById('backtestResult').innerHTML = '<p>回测运行中...</p>';
+  try {
+    const r = await fetch('/api/backtest/run', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({symbol, strategy, params, start_date: start, end_date: end, initial_cash: cash})
+    });
+    const d = await r.json();
+    if (!d.ok) { document.getElementById('backtestResult').innerHTML = '<p class="down">错误: ' + d.error + '</p>'; return; }
+    const res = d.result;
+    document.getElementById('backtestResult').innerHTML = `
+      <div class="grid3">
+        <div class="stats-card"><div class="num ${res.total_return_pct >= 0 ? 'up' : 'down'}">${res.total_return_pct}%</div><div class="sub">总收益</div></div>
+        <div class="stats-card"><div class="num">¥${res.final_value.toLocaleString()}</div><div class="sub">终值 (${res.initial_cash.toLocaleString()})</div></div>
+        <div class="stats-card"><div class="num ${res.max_drawdown_pct > 10 ? 'down' : ''}">${res.max_drawdown_pct}%</div><div class="sub">最大回撤</div></div>
+      </div>
+      <div class="grid3" style="margin-top:8px;">
+        <div class="stats-card"><div class="num">${res.sharpe !== null ? res.sharpe : '-'}</div><div class="sub">夏普比率</div></div>
+        <div class="stats-card"><div class="num">${res.win_rate}%</div><div class="sub">胜率 (${res.win_trades}胜/${res.loss_trades}负)</div></div>
+        <div class="stats-card"><div class="num">${res.annual_return_pct}%</div><div class="sub">年化收益</div></div>
+      </div>
+      <div style="margin-top:8px;font-size:12px;color:#8b949e;">${res.strategy} 策略 | ${symbol} | ${res.start} ~ ${res.end} | 共${res.total_trades}笔交易</div>
+    `;
+  } catch(e) {
+    document.getElementById('backtestResult').innerHTML = '<p class="down">运行失败: ' + e.message + '</p>';
+  }
+}
+
+async function runCompare() {
+  const symbol = document.getElementById('btSymbol').value.trim() || '000001';
+  const start = document.getElementById('btStart').value;
+  const end = document.getElementById('btEnd').value;
+  const cash = parseFloat(document.getElementById('btCash').value) * 10000 || 500000;
+
+  document.getElementById('compareResult').innerHTML = '<p>运行五策略对比...</p>';
+  try {
+    const r = await fetch('/api/backtest/compare', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({symbol, start_date: start, end_date: end, initial_cash: cash, 
+        strategies: ['double_ma','rsi','bollinger','macd','multi']})
+    });
+    const d = await r.json();
+    if (!d.ok) { document.getElementById('compareResult').innerHTML = '<p class="down">错误: ' + d.error + '</p>'; return; }
+    const res = d.results || [];
+    if (!res.length) { document.getElementById('compareResult').innerHTML = '<p class="down">无结果</p>'; return; }
+    
+    let html = '<table><thead><tr><th>策略</th><th>收益%</th><th>年化%</th><th>回撤%</th><th>夏普</th><th>交易</th><th>胜率%</th></tr></thead><tbody>';
+    res.sort((a, b) => (b.total_return_pct || 0) - (a.total_return_pct || 0));
+    res.forEach(r => {
+      html += `<tr style="${r.total_return_pct === Math.max(...res.map(x => x.total_return_pct || 0)) ? 'background:#1c2128;' : ''}">
+        <td><strong>${r.strategy}</strong></td>
+        <td class="${r.total_return_pct >= 0 ? 'up' : 'down'}">${r.total_return_pct}%</td>
+        <td>${r.annual_return_pct}%</td>
+        <td class="${r.max_drawdown_pct > 10 ? 'down' : ''}">${r.max_drawdown_pct}%</td>
+        <td>${r.sharpe !== null ? r.sharpe : '-'}</td>
+        <td>${r.total_trades}</td>
+        <td>${r.win_rate}%</td>
+      </tr>`;
+    });
+    html += '</tbody></table>';
+    document.getElementById('compareResult').innerHTML = html;
+  } catch(e) {
+    document.getElementById('compareResult').innerHTML = '<p class="down">失败: ' + e.message + '</p>';
+  }
+}
+
+async function runOptimize() {
+  const symbol = document.getElementById('btSymbol').value.trim() || '000001';
+  const strategy = document.getElementById('btStrategy').value;
+  const start = document.getElementById('btStart').value;
+  const end = document.getElementById('btEnd').value;
+  const cash = parseFloat(document.getElementById('btCash').value) * 10000 || 500000;
+
+  // 选择优化参数
+  const paramMap = {
+    double_ma: 'short_period', rsi: 'rsi_period', bollinger: 'period',
+    macd: 'fast_period', multi: 'ma_period',
+    golden_eye: 'ma_period', chan: 'ma_filter'
+  };
+  const paramName = paramMap[strategy] || 'short_period';
+  const values = [5, 10, 15, 20, 30, 40, 60];
+
+  document.getElementById('optimizeResult').innerHTML = '<p>扫描 ${paramName} 参数中...</p>';
+  try {
+    const r = await fetch('/api/backtest/optimize', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({symbol, strategy, param_name: paramName, param_values: values,
+        start_date: start, end_date: end, initial_cash: cash})
+    });
+    const d = await r.json();
+    if (!d.ok) { document.getElementById('optimizeResult').innerHTML = '<p class="down">错误: ' + d.error + '</p>'; return; }
+    const res = d.results || [];
+    if (!res.length) { document.getElementById('optimizeResult').innerHTML = '<p class="down">无结果</p>'; return; }
+
+    let html = `<p style="margin-bottom:8px;font-size:12px;color:#8b949e;">优化参数: <strong>${d.param_name}</strong> | 策略: ${d.strategy} | 标的: ${d.symbol}</p>`;
+    html += '<table><thead><tr><th>参数值</th><th>终值</th><th>收益%</th><th>回撤%</th><th>夏普</th><th>交易</th><th>胜率%</th><th>评分</th></tr></thead><tbody>';
+    res.sort((a, b) => (b.score || -999) - (a.score || -999));
+    res.forEach(r => {
+      const isBest = r === res[0];
+      html += `<tr style="${isBest ? 'background:#1c2128;' : ''}">
+        <td><strong>${r.param_value}</strong></td>
+        <td>¥${r.final_value?.toLocaleString() || '-'}</td>
+        <td class="${(r.total_return_pct || 0) >= 0 ? 'up' : 'down'}">${r.total_return_pct || 0}%</td>
+        <td>${r.max_drawdown_pct || 0}%</td>
+        <td>${r.sharpe !== null ? r.sharpe : '-'}</td>
+        <td>${r.total_trades || 0}</td>
+        <td>${r.win_rate || 0}%</td>
+        <td><strong>${r.score || '-'}</strong>${isBest ? ' ⭐' : ''}</td>
+      </tr>`;
+    });
+    html += '</tbody></table>';
+    if (d.best) html += `<p style="margin-top:8px;font-size:12px;color:#3fb950;">最佳参数: ${d.param_name} = ${d.best.param_value} (评分: ${d.best.score})</p>`;
+    document.getElementById('optimizeResult').innerHTML = html;
+  } catch(e) {
+    document.getElementById('optimizeResult').innerHTML = '<p class="down">失败: ' + e.message + '</p>';
+  }
+}
+
+// 策略切换时自动加载参数
+function switchTab(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('page-' + name).classList.add('active');
+  document.querySelector('.tab[onclick*="' + name + '"]').classList.add('active');
+  if (name === 'dashboard') loadDashboard();
+  if (name === 'positions') loadPositions();
+  if (name === 'stats') loadStats();
+  if (name === 'futures') { loadFutures(); loadTrades(); }
+  if (name === 'strategy') { setDateDefaults(); loadStrategyParams(); }
+}
+
+// ===== AI策略生成 =====
+
+async function generateAIStrategy() {
+  const idea = document.getElementById('aiStrategyIdea').value.trim();
+  if (!idea) {
+    document.getElementById('aiStrategyResult').innerHTML = '<p class="down">请先输入策略想法</p>';
+    return;
+  }
+  const container = document.getElementById('aiStrategyResult');
+  container.innerHTML = '<p>🤖 正在调用DeepSeek生成策略...</p>';
+  try {
+    const r = await fetch('/api/strategy/generate', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({idea})
+    });
+    const d = await r.json();
+    if (!d.ok) {
+      container.innerHTML = '<p class="down">生成失败: ' + (d.error || '未知错误') + '</p>';
+      return;
+    }
+    container.innerHTML = `
+      <div style="background:#1c2128;border:1px solid #30363d;border-radius:8px;padding:12px;">
+        <p style="color:#3fb950;font-weight:bold;margin-bottom:8px;">✅ 策略生成成功</p>
+        <div class="grid3">
+          <div class="stats-card"><div class="num">${d.name}</div><div class="sub">策略名称</div></div>
+          <div class="stats-card"><div class="num">${d.lines}</div><div class="sub">代码行数</div></div>
+          <div class="stats-card"><div class="num">${d.register_status || '已注册'}</div><div class="sub">状态</div></div>
+        </div>
+        <details style="margin-top:8px;">
+          <summary style="color:#58a6ff;cursor:pointer;font-size:12px;">查看生成代码</summary>
+          <pre style="background:#0d1117;padding:8px;border-radius:4px;font-size:11px;overflow-x:auto;margin-top:8px;max-height:300px;">${escapeHtml(d.code)}</pre>
+        </details>
+        <p style="color:#8b949e;font-size:12px;margin-top:8px;">💡 切换到「运行回测」下拉框可选新策略，直接测试</p>
+      </div>
+    `;
+    // 刷新策略下拉
+    loadStrategyParams();
+  } catch(e) {
+    container.innerHTML = '<p class="down">请求失败: ' + e.message + '</p>';
+  }
+}
+
+async function loadGeneratedStrategies() {
+  const container = document.getElementById('aiStrategyResult');
+  container.innerHTML = '<p>加载已生成的策略...</p>';
+  try {
+    const r = await fetch('/api/strategy/list');
+    const d = await r.json();
+    if (!d.ok || !d.strategies || !d.strategies.length) {
+      container.innerHTML = '<p style="color:#8b949e;">暂无已生成的AI策略，输入想法生成第一个吧</p>';
+      return;
+    }
+    let html = '<table><thead><tr><th>策略名</th><th>类名</th><th>参数</th><th>文件</th></tr></thead><tbody>';
+    d.strategies.forEach(s => {
+      const paramStr = Object.entries(s.params || {}).map(([k, v]) => `${k}=${v}`).join(', ');
+      html += `<tr><td>${s.name}</td><td style="font-size:11px;color:#8b949e;">${s.class_name}</td><td style="font-size:11px;color:#8b949e;">${paramStr || '-'}</td><td style="font-size:10px;color:#8b949e;">${s.file || '-'}</td></tr>`;
+    });
+    html += '</tbody></table>';
+    container.innerHTML = html;
+  } catch(e) {
+    container.innerHTML = '<p class="down">加载失败: ' + e.message + '</p>';
+  }
+}
+
+function escapeHtml(text) {
+  const d = document.createElement('div');
+  d.textContent = text;
+  return d.innerHTML;
+}
+
+// 初值
+setDateDefaults();
+loadStrategyParams();
+
 // 自动加载仪表盘
-switchTab('dashboard');
+// switchTab('dashboard'); 已由同名函数覆盖，删掉旧调用
 </script>
 </body>
 </html>

@@ -1,0 +1,66 @@
+{
+  "orders": [
+    {
+      "id": "600309_20260424_135259",
+      "code": "600309",
+      "name": "万华化学",
+      "direction": "long",
+      "open_price": 89.6,
+      "quantity": 100,
+      "open_time": "2026-04-24 13:52",
+      "strategy": "三重共振",
+      "status": "open",
+      "close_price": null,
+      "close_time": null,
+      "pnl": 0,
+      "pnl_pct": 0
+    },
+    {
+      "id": "600566_20260424_135259",
+      "code": "600566",
+      "name": "济川药业",
+      "direction": "long",
+      "open_price": 26.65,
+      "quantity": 100,
+      "open_time": "2026-04-24 13:52",
+      "strategy": "三重共振",
+      "status": "open",
+      "close_price": null,
+      "close_time": null,
+      "pnl": 0,
+      "pnl_pct": 0
+    },
+    {
+      "id": "688981_20260424_135259",
+      "code": "688981",
+      "name": "中芯国际",
+      "direction": "long",
+      "open_price": 111.09,
+      "quantity": 100,
+      "open_time": "2026-04-24 13:52",
+      "strategy": "三重共振",
+      "status": "open",
+      "close_price": null,
+      "close_time": null,
+      "pnl": 0,
+      "pnl_pct": 0
+    },
+    {
+      "id": "600330_20260424_140146",
+      "code": "600330",
+      "name": "天通股份",
+      "direction": "long",
+      "open_price": 26.13,
+      "quantity": 100,
+      "open_time": "2026-04-24 14:01",
+      "strategy": "三重共振",
+      "status": "open",
+      "close_price": null,
+      "close_time": null,
+      "pnl": 0,
+      "pnl_pct": 0
+    }
+  ],
+  "balance": 1000000,
+  "total_pnl": 0
+}
